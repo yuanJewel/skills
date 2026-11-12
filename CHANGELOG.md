@@ -4,6 +4,33 @@ All notable changes to this library are recorded here. The format follows [Keep 
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-11-12
+
+### Added
+- `plan-outline` 0.1.0: add overall proposals and boundary design with one requirements/proposal format, request provenance, external agreements, measurable acceptance and open decisions. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+- `branch-lifecycle` 0.1.1: add a parameterised task branch/worktree lifecycle, immutable release/archive tags, frozen candidate evidence and safe closure with dirty-worktree recovery. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+- `context-budget` 0.1.0: add session context-pressure measurement, configurable warning and working limits, handling of unknown readings, and phase checkpoints linked to continuation. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+
+### Changed
+- `plan-design` 0.1.1: separate detailed design within an approved proposal from overall direction; move requirement formatting to `plan-outline` and remove duplicate detailed-design sections. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+- `documentation-authoring` 0.1.3: define task-document tiers and ownership; add technical, build, test, acceptance and delivery templates, agent entry/instruction templates, and standing-document guidance. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+- `systematic-diagnosis` 0.1.3 and `guided-evidence-collection` 0.1.2: combine bounded local read-only probes, timeline alignment and diagnosis into one method, ledger and report; keep user-run evidence collection outside the agent's permitted environment separate and retain the transferred licences. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+- `code-security-review` 0.1.3: rename `security-review` to avoid a host built-in name collision, preserve the security method and licence, and describe security work during acceptance. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+- `context-handoff` 0.1.3, `role-bootstrap` 0.1.1 and `archive-maintenance` 0.1.2: centralise continuation and write transfer, keep role matching separate, and consolidate task-material retention and recovery; leave branch topology and closure to `branch-lifecycle`. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+- `ai-workspace-governance` 0.1.2 and `project-context` 0.1.1: align workspace layouts, handover fields and context maps with the requirements/details document set and tiered agent documents; keep existing plan filenames. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+- `subtask-dispatch` 0.1.1: keep original requests and separate understanding, decisions, sourced facts and unknowns in task briefs; reference approved design instead of prescribing a new solution. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+- `plan-review` 0.1.2, `task-implementation` 0.1.1, `change-review` 0.1.3, `test-strategy` 0.1.2, `verification-gate` 0.1.2, `release-readiness` 0.1.2 and `skill-maintenance` 0.1.2: clarify proposal review, writing, testing, independent verification and acceptance triggers, adjacent method boundaries, and shared report/checklist fields. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+- `ai-trace-audit` 0.1.2 and `coding-conventions` 0.1.2: put conclusions and decisions needed before evidence in review templates and align their report headers. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+- `go-patterns` 0.1.1, `go-testing` 0.1.1, `grpc-proto-contract` 0.1.1, `http-api-design` 0.1.1, `mysql-migration-safety` 0.1.1, `ldap-rbac` 0.1.1 and `cloud-api-integration` 0.1.1: standardise conclusion-first report headers and decision/evidence fields in backend, contract and integration templates. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+- `vue3-development` 0.1.1, `vue-testing` 0.1.1, `pytest-patterns` 0.1.1 and `playwright-e2e` 0.1.1: standardise conclusion-first report headers and decision/evidence fields in frontend and test templates. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+- `deployment-patterns` 0.1.1, `docker-local-environment` 0.1.1, `external-dependency-simulation` 0.1.1, `gitlab-webhook-local-git` 0.1.1, `jenkins-pipeline-jjb` 0.1.1 and `container-image-management` 0.1.2: standardise conclusion-first report headers and decision/evidence fields in environment, delivery and pipeline templates. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+
+### Removed
+- Remove the standalone `readonly-ops-diagnostics` package after merging its method, references, report fields and licences into `systematic-diagnosis` 0.1.3; no duplicate discovery entry remains. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+
+### Docs
+- Refresh English/Chinese README indexes, package modification notices and the third-party notice summary to reflect current package versions, new packages, renames and transferred licences. ([0452ed0](https://github.com/yuanJewel/skills/commit/0452ed05eb23a843faeda084fae6d7730aaf4336))
+
 ## [0.1.1] - 2026-10-21
 
 ### Added
