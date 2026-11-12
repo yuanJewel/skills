@@ -15,7 +15,8 @@ Escalate scope stepwise: existing evidence -> narrow sampling of one target -> a
 Each widening states why it can distinguish the current hypotheses; it is not a scan of the whole workspace or all container logs.
 A dynamic "recent" must be replaced by the actual collection window, so samples from different rounds are not compared by mistake.
 
-Local reproduction needs independent purely synthetic input, seed, execution and cleanup records; this skill only proposes the design, and the corresponding test process runs it when existing authorisation explicitly covers it.
+Local reproduction needs independent purely synthetic input, seed, execution and cleanup records.
+A read-only collection request only proposes that experiment; run it through the diagnosis loop when existing authorisation explicitly covers it.
 When an application fix needs code changes, hand it to the approved implementation scope; do not fix in passing because the diagnostic tool happens to have write capability.
 
 Positive example: for an endpoint timeout, first look at pool_wait's share of total latency, then verify connection return in this case.

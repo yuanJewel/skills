@@ -2,7 +2,7 @@
 name: go-testing
 description: Write, review or diagnose Go tests, choosing table-driven tests, stubs, httptest, concurrency, fuzzing and isolated integration verification by public behaviour. Existing healthy tests are not rewritten because the skill is used, and coverage does not replace fault-detection power.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Go behaviour tests

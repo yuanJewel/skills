@@ -1,5 +1,7 @@
 # Structure, facts and terminology
 
+These four purposes apply to reader documentation, one of the standing documents in [Standing documents](standing-docs.md).
+
 Read this page when the document type is unclear, facts conflict or a document is being reorganised. First choose the reader's main path, then add the necessary explanation.
 
 ## Four structures

@@ -2,7 +2,7 @@
 name: deployment-patterns
 description: Design or review artefact deployment, blue/green, rolling and canary cutover, health gates and rollback state, and rehearse them in an authorised local synthetic environment. Use for explicit deployment strategy or script changes; does not obtain production execution rights and does not expand into unrelated cluster building.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Deployment strategy and local rehearsal

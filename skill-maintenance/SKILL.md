@@ -1,8 +1,8 @@
 ---
 name: skill-maintenance
-description: Design, review, or within approved scope author and upgrade shared Skills; covers method extraction, trigger and behaviour evaluation, source licensing and cross-project compatibility maintenance. Ordinary project-document wording edits and using an existing Skill to complete a business task do not trigger this package.
+description: When designing a reusable Skill, writing or upgrading an authorised Skill package, or reviewing and accepting a specified Skill candidate, maintain capability boundaries, trigger and behaviour evaluation, licensing and cross-project compatibility. Ordinary project-document editing belongs to documentation-authoring; using an existing Skill for a business task does not trigger package maintenance. Design, implementation and independent review remain separate modes.
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # Shared Skill maintenance
@@ -27,7 +27,7 @@ The three modes are independent; an accepted design or a review without objectio
 4. **Shared upgrade**: when version, discovery mechanism, dependencies or consumer contract change, read [Compatibility and upgrades](references/compatibility-and-upgrades.md). Before changing the shared original, pin affected consumers, recovery point and verification scope; do not assume already-loaded sessions refresh automatically.
 5. **Deliver**: give the mode's artefact, actual evidence, unverified items and consumer impact; version/approval/key review go to the task record, the package keeps only the current method. Clean up your own temporary material per the existing retention rule; do not delete evidence still referenced.
 
-Submit source registrations with the [source record](assets/source-record.md) to the sole writer of the library-level ledger. Formal plan structure consumes the plan method of `plan-design`, continuation state consumes `context-handoff`, retention and recovery consume `archive-maintenance`; compose by semantics, installing the whole library is not required, and this package maintains no second set of their templates.
+Submit source registrations with the [source record](assets/source-record.md) to the sole writer of the library-level ledger. Overall proposal structure consumes `plan-outline` and implementation design consumes `plan-design`, continuation state consumes `context-handoff`, retention and recovery consume `archive-maintenance`; compose by semantics, installing the whole library is not required, and this package maintains no second set of their templates.
 
 ## Read-only check
 

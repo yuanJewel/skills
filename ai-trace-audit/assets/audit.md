@@ -1,9 +1,13 @@
 # Content boundary and truthfulness audit
 
+Conclusion: `{{conclusion}}` (no substantive finding / issues present / insufficient evidence); no authorship judgment.
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 - Candidate scope/content identity: `{{scope_and_content_identity}}` (include new, uncommitted and generation sources); identical before/after: `{{identical_before_and_after}}`.
 - Original requirement and project rules: `{{content_boundary_rules}}`.
 - Reading and method: `{{files_and_call_chains}}`; static analysis / actual runs: `{{methods_used}}`; unverified: `{{unverified_items}}`.
-- Conclusion: `{{conclusion}}` (no substantive finding / issues present / insufficient evidence); no authorship judgment.
 
 | ID/location | Category | Actual text purpose or factual difference | Rule and implementation evidence | Impact/minimal suggestion |
 | --- | --- | --- | --- | --- |

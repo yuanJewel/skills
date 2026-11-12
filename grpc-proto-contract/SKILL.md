@@ -2,7 +2,7 @@
 name: grpc-proto-contract
 description: Design, change or review Protocol Buffers and gRPC contracts, assessing schema evolution, generated code and mixed-version runtime behaviour. Use for proto changes, client upgrades and compatibility failures; do not expand into a whole-protocol overhaul just because ordinary business code calls gRPC.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Protobuf and gRPC contracts

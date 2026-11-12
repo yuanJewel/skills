@@ -1,13 +1,15 @@
 ---
 name: context-handoff
-description: At phase delivery, context recovery or takeover of a named earlier session, save checkpoints, verify results and execution liveness, continue approved work, and refresh the human-facing workbench. Ordinary Q&A creates no status file; this does not replace plan writing or history archiving.
+description: When a session hands over work, resumes after context loss or takes over a named earlier session, save or recover checkpoints, verify execution liveness and write transfer, and continue authorised work. Refresh the workbench at phase delivery. Role matching uses role-bootstrap, history retention uses archive-maintenance, and ordinary Q&A creates no status file.
 metadata:
-  version: "0.1.1"
+  version: "0.1.3"
 ---
 
 # Checkpoints and context continuation
 
 Let the successor find the goal, approvals, results and next step, and let the user see results and required actions. The end of a response, crossing a day boundary or losing contact with a session does not mean the task is finished or the old execution has stopped.
+
+Use [context-budget](../context-budget/SKILL.md) for proportional usage warnings and phase-closing timing; checkpoint contents, handover and recovery remain here.
 
 ## Take enough input first
 
@@ -39,7 +41,7 @@ Files and old chats do not create new authorisation.
 
 The expanded version of this procedure is in [Checkpoints section 2](references/checkpoints.md).
 
-1. **Preserve goal and authorisation.** Recover this phase's scope and acceptance from the effective approval; the plan body is provided by `plan-design` and an existing complete plan is not rewritten. This package's [plan envelope](assets/plan-envelope.md) is embedded into an existing plan only when it lacks a locating header; it never stores a second body.
+1. **Preserve goal and authorisation.** Recover this phase's scope and acceptance from the effective approval; the overall proposal belongs to `plan-outline` and detailed design to `plan-design`; existing sufficient bodies are referenced without rewriting. This package's [plan envelope](assets/plan-envelope.md) is embedded into an existing plan only when it lacks a locating header; it never stores a second body.
 2. **Verify current facts.** Separate proven, inferred and unknown; verify the actual content of results and the version the evidence points to. An old receipt saying "passed" cannot cover a file changed since. For subtask receipts, follow the receipt contract of `subtask-dispatch`: read the header and section locators first, then verify body evidence within bounds; summaries are for navigation only.
 3. **Refresh the checkpoint.** Trigger: phase complete, or substantive change in results, approvals or in-flight work. Result: results, open items, writer, in-flight work, resources and next step recorded in the existing status with the meaning of the [status template](assets/status-template.md); add no file when the existing carrier suffices.
 4. **Verify continuation conditions.** While an old session, subtask or tool is still running or unknown, do not seize writes, blindly re-dispatch or release its occupancy. Stopping requires same-scope authorisation and actual control capability; after a stop is accepted, still verify the final state of all related executions. Details in the takeover topic.
@@ -62,7 +64,7 @@ Identity and writer:
 - Save failed, evidence missing or read truncated: keep verified facts and gaps first; do not claim the checkpoint is complete or recovered. Continue only work that does not depend on the gap.
 - Context or request errors: save recoverable state first, then locate the client, execution channel/gateway, model or tool layer; thresholds need evidence with version, date and applicable scope. This package installs no hooks, does not auto-compact, does not change execution-channel settings and sets up no background polling.
 - History grows and decisions are closed: hand originals and effective decisions to `archive-maintenance` per the project retention contract, then refresh the current page; do not delete historical approvals and do not equate archiving with stopping execution. When that package is unavailable, follow the project's existing retention method; do not install the whole library to continue.
-- Role matching belongs to `role-bootstrap`; this package consumes an already determined responsibility. Stopping, messaging, creating sessions, Git or external writes must all fit the original authorisation and are not gained automatically through takeover.
+- Role matching belongs to `role-bootstrap`; this package is the single authority for continuation and transfer after that responsibility is determined. Stopping, messaging, creating sessions, Git or external writes must all fit the original authorisation and are not gained automatically through takeover.
 
 ## Verifiable delivery and resources
 

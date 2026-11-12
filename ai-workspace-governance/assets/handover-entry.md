@@ -26,7 +26,13 @@ Delete this introduction when embedding the entry. The user forwards the locatin
 
 ### {{handover_id}} receipt
 
-{{reception_and_limit_confirmation_results_evidence_gaps_and_stop_writing_statement}}
+- Received: {{reception_time_with_timezone_and_stage_limit_confirmation}}
+- Result: {{actual_results_and_scope}}
+- Evidence: {{candidate_identity_checks_and_evidence_locations}}
+- Gaps: {{unfinished_unverified_and_next_owner_or_none}}
+- Stopped writing: {{exact_scope_stop_time_with_timezone_and_in_flight_state}}
+
+Receipt field rules: `documentation-authoring` agent documents; location and write transfer: `ai-workspace-governance` collaboration contract.
 
 #### Locating sentence to forward (delivery only; do not embed this section)
 

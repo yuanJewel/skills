@@ -2,7 +2,7 @@
 name: vue-testing
 description: Write, review or diagnose behaviour tests for Vue components, Pinia stores and composables, choosing real or stub boundaries and controlling async. Use for a concrete testing need; real layout, native browser events and end-to-end chains need browser-layer evidence.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Vue behaviour testing

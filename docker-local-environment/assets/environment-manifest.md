@@ -1,5 +1,10 @@
 # Local environment manifest
 
+Conclusion: {{verdict_scope_and_limits}}
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 Filled in by the environment executor; write "unverified" for unknowns; do not pass template defaults off as observations.
 
 - Task/node/sole writer: {{identity}}

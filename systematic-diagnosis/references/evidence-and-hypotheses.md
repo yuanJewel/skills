@@ -1,4 +1,4 @@
-# Time, evidence and hypotheses
+# Evidence and timelines
 
 ## First unify time to the same instant
 
@@ -10,16 +10,17 @@ For example, 10:00+08:00 and 02:00Z are the same instant; the former is not eigh
 Time corrections keep the original; never edit the original log directly.
 Correlation IDs/operation IDs and monotonic stage sequence numbers help, but verify whether they are unique across processes.
 
-## Falsifiable hypotheses
+## Enter evidence into the diagnosis loop
 
 A symptom states who saw what and when; a trigger is a correlated change; a root cause needs a mechanism and counter-evidence.
 "Timeouts appeared after the deployment" does not mean the deployment caused the timeouts.
-Rank by likelihood x impact x verification cost, but do not treat subjective scores as evidence.
+Use the [hypothesis ledger](../assets/hypothesis-ledger.md) as the single record of predictions, support, counter-evidence and experiments.
+The [reproduction method](reproduction-and-hypotheses.md) defines how to discriminate hypotheses; local collection uses the same loop.
+Rank observations by how much they distinguish plausible causes and by verification cost; subjective scores are not evidence.
 
-| Hypothesis | Support | Counter-evidence/alternative explanation | Smallest distinguishing probe | Conclusion |
-| --- | --- | --- | --- | --- |
-| Pool exhaustion causes queueing | pool_wait rises in the same window | Normal concurrency with timely connection return weakens it; dependency latency can also exhaust the pool | Bounded pool wait/active/return metrics | Supported/weakened/unknown |
-| DNS/connection establishment failure | Errors in the connect phase | If established connections fail too, investigate the server side instead | Per-phase latency/error category | Not verified by restarting |
+For example, pool_wait rising in the symptom window supports pool exhaustion, but slow dependencies can exhaust a healthy pool too.
+A bounded pool-wait/active/return observation distinguishes these explanations better than another timeout log.
+For connection failures, compare connect-phase and already-established-connection errors; restarting is not a discriminating read-only probe.
 
 Look first for evidence that distinguishes competing hypotheses; do not search for synonymous log lines to support the first guess.
 Each conclusion links the exact evidence range and records uncovered time/targets and conflicts.
@@ -32,7 +33,8 @@ Confidence explains its basis, e.g. "two independent metrics agree, but the conn
 Keep safe summaries of contradictory evidence as they are; never delete samples that do not support the conclusion.
 
 The smallest next step carries a target, allowed read-only action, expected supporting/refuting result and stop condition.
-If distinguishing requires reproduction/latency injection/restart, explicitly hand off to a separate approved test or implementation task; this diagnosis does not execute it automatically.
+If distinguishing requires reproduction, latency injection or restart, apply the diagnosis loop's separate experiment/implementation authority.
+A read-only collection request does not authorise those operations.
 
 After a fix, verification on the same candidate/same symptom is still needed; "restart recommended" cannot be written as "recovered", and a brief non-recurrence does not mean the root cause is resolved.
 Handover on interruption keeps evidence times and in-flight work; old conclusions are revised with new evidence, and historical originals are not altered.

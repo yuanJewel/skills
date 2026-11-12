@@ -1,5 +1,10 @@
 # MySQL migration plan
 
+Conclusion: {{verdict_scope_and_limits}}
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 - Goal/approved scope/owner and candidate identity: {{existing_task_reference}}
 - Actual version/engine and evidence: {{do_not_substitute_dependency_files}}
 - Old/new schema, indexes/constraints/encoding/partitions: {{explicit_diff_and_ddl_candidates}}

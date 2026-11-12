@@ -2,7 +2,7 @@
 name: vue3-development
 description: Implement or review the state flow, async side effects and interaction states of Vue 3 components, stores and composables. Use for a defined front-end behaviour change; do not refactor the whole front end because a Vue keyword appears, and do not force migration of existing Options API code.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Vue 3 behaviour development

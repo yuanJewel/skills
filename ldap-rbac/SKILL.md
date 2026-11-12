@@ -2,7 +2,7 @@
 name: ldap-rbac
 description: Design, review and synthetically verify LDAP login, directory sync, group-to-role mapping, API authorisation and revocation. Use for bind/search, identity uniqueness and stale-session invalidation problems. It obtains no credentials, queries no real directory and does not change existing permission categories on its own.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # LDAP authentication and authorisation

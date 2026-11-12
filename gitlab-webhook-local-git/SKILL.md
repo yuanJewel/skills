@@ -2,7 +2,7 @@
 name: gitlab-webhook-local-git
 description: Design, review and synthetically verify GitLab webhook authentication, event selection, retries and out-of-order delivery, plus approved isolated local Git protocol tests. Does not register real hooks, open external tunnels, operate on repositories at real domains, or write to business repositories.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # GitLab events and the local Git boundary

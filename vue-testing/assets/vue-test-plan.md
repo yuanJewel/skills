@@ -1,5 +1,10 @@
 # Vue test plan and evidence
 
+Conclusion: {{verdict_scope_and_limits}}
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 Behaviour/source: {{input -> action -> output; rejections and boundaries}}.
 Candidate and capability: {{Vue/VTU/Vitest/Pinia/DOM/plugin versions, existing commands; write unknown when not provided}}.
 Test boundary: {{component/store/composable, mount scope, observation surface and reason for the choice}}.

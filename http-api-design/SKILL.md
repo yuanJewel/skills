@@ -2,7 +2,7 @@
 name: http-api-design
 description: Design or review new and evolving HTTP endpoints, making inputs and outputs, permissions, errors, idempotency, pagination and compatibility windows explicit. Internal fixes under an established contract verify only the affected boundaries; do not rebuild product requirements out of REST preference.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # HTTP API contract

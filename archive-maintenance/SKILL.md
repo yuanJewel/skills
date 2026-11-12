@@ -1,8 +1,8 @@
 ---
 name: archive-maintenance
-description: When active documents, rules, decisions or evidence need archiving, a shorter current entry, or history recovery, classify the retention contract, verify references and prove recoverability. Use for material lifecycle governance; does not perform business data migration and does not auto-clean files because they grew large or old.
+description: When a session archives completed task materials, decisions, rules or evidence, retires closed register records or recovers historical originals, classify retention obligations, migrate references and prove recoverability. Live session handover uses context-handoff and Git refs/worktrees use branch-lifecycle. Age or file size alone never authorises cleanup; business data migration is excluded.
 metadata:
-  version: "0.1.0"
+  version: "0.1.2"
 ---
 
 # Archiving, retention and recovery
@@ -17,9 +17,12 @@ First confirm whether the user needs a classification proposal, an actual archiv
 | --- | --- |
 | Chosen workspace, active root, archive root, file list and sole writer | Locate scope; missing object -> locate it first; missing write permission -> read-only classification is still possible; never guess cross-project roots. |
 | Category, age/capacity policy, legal or project retention contract | Decide whether an object may be moved out; without a period give a proposal only, never set a retention period yourself. |
-| Current activity/in-flight state, sensitive no-read scope | Active or unknown objects stay in place; when the old writer cannot be stopped, do not copy it into a "confirmed version". Do not open no-read files to compute a hash. |
+| Current activity/in-flight state, sensitive no-read scope | Active or unknown objects stay in place; when the old writer cannot be stopped, do not copy it into a "confirmed version". Do not open no-read files to compute a hash. Use `context-handoff` for uncertain execution or write transfer. |
 | Reference consumers, historical reference intent, recovery purpose and authorisation scope | Decide which pointers to change and which old entries to keep; with incomplete consumers, note the gap and never claim there are no references anywhere. |
 | Free space, writable target, verification output location | Copying needs source and new copy side by side, recovery scratch space and headroom; when short, never delete the source first to free space. |
+
+For task closure, abandoned worktrees and closed register rows, read the [task-material retention guidance](references/retention-and-references.md#task-materials).
+Git ref creation, integration and worktree removal stay in [branch-lifecycle](../branch-lifecycle/SKILL.md); archives do not stop executions.
 
 ## Lifecycle order
 
@@ -55,6 +58,9 @@ Execute each step as "What / Stop condition / Artefact":
    - Artefact: this batch's manifest and results, logical bytes before and after (may use verifier `summary.bytes_by_role`) and actual space change; unfinished items stay in their current state. Leftovers from subtasks are taken over by the main task; the end of a response does not mean cleanup is complete.
 
 A successful `verify` is only a checkpoint within the manifest, not delete permission, a concurrency lock, or proof of library-wide references. Before final move-out, keep writers stopped and verify the latest state; if a stable window cannot be established, keep the source.
+
+Recovery copies, temporary manifests and local verification resources are tracked and reclaimed per the local resource cleanup rules of `task-implementation`.
+Preserve required archive evidence; cleanup permission never follows from a verifier pass.
 
 ## Scenarios and resources
 

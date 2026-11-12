@@ -1,5 +1,10 @@
 # Go test evidence
 
+Conclusion: {{what this evidence cannot establish; next step}}
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 - Goal / acceptance / candidate identity: {{task_reference, source and test versions}}
 - Tools: {{minimum version, actual Go/dependencies/OS; unknown items}}
 - Test scope: {{packages, name filter, tags, short/race/fuzz/benchmark}}
@@ -15,4 +20,3 @@
 - Integration and race: {{separate results; pure stubs do not stand in for the real implementation}}
 - Failure and recovery: {{minimal failing input/seed, root-cause category, candidate change and re-verification}}
 - Cleanup / in-flight: {{own resources, leftovers, whether processes have terminated}}
-- Not covered and conclusion: {{what this evidence cannot establish; next step}}

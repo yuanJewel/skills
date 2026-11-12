@@ -12,7 +12,30 @@
 
 When age, capacity or count crosses a threshold, first count and classify; without configuration give an auditable proposal and never set a default period yourself. Contracts such as legal hold, complete audit sets, or no-modify/no-delete apply only to their own objects. A business audit requirement of "complete and queryable online + archive" does not mean all AI drafts are kept forever, and grants this package no business migration permission. Old directories the current task explicitly keeps are not put on the move-out list.
 
-Each fact has a single current authoritative destination; historical originals may be preserved in multiple copies, but the index marks version and state. Errors in a confirmed item are linked to a new erratum item, never patched in place. The current workbench/checkpoint uses the existing `context-handoff` contract: move handled items out only after a successful save; with nothing pending, keep no empty sections or internal logs. This package provides archive evidence only.
+Each fact has a single current authoritative destination; historical originals may be preserved in multiple copies, but the index marks version and state. Errors in a confirmed item are linked to a new erratum item, never patched in place. The current workbench/checkpoint uses the existing `context-handoff` contract: move handled items out only after a successful save and follow its workbench format without adding display rules here. This package provides archive evidence only.
+
+<a id="task-materials"></a>
+
+## Task materials, abandoned worktrees and register retention
+
+`branch-lifecycle` owns Git refs and worktree operations; this package owns the materials and retention decisions those operations consume.
+Before branch/worktree closure, classify approvals, review evidence, uncommitted or untracked files and task-register records separately.
+
+- Record the stable task, source branch/commit and actual integration or archive ref as provenance.
+  A Git tag preserves committed history only; it cannot prove that residual files, attachments or original approvals were saved.
+- Active or unknown writers -> leave their material and worktree in place and use `context-handoff` to verify continuation conditions.
+  Do not freeze a copy as confirmed while another writer may still change the source.
+- Dirty worktree after integration -> keep the integrated candidate and residual changes distinct.
+  Preserve residual material under the authorised file list and retention contract before referring closure back to `branch-lifecycle`.
+  Do not read excluded credentials, copy an entire home directory or remove residuals because the branch tip is reachable.
+- Abandonment decision -> record what is cancelled, what history/material remains required and who may close the object.
+  Missing decision or retention scope -> classification may continue, but dependent deletion remains paused.
+- Closed task-register rows -> retain baseline, candidate, integration mapping, evidence locators and closure facts for the supplied interval.
+  Remove only expired closed rows when the contract permits; unknown intervals and active records do not expire automatically.
+
+Use the normal manifest/reference/recovery lifecycle below for selected files.
+Record verified archive and recovery locations in the existing task record before removing an active pointer.
+Return only preservation evidence and unresolved gaps to `branch-lifecycle`; a successful archive does not authorise ref deletion or worktree removal.
 
 ## Reference coverage must be reported separately
 

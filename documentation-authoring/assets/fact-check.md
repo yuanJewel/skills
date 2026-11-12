@@ -9,6 +9,7 @@ Check scope and method: `{{scope_and_methods}}` (source reading / synthetic run 
 
 ## Format and examples
 
+- Document-set check: {{pre_delivery_check_result}}
 - Commands/code: synthetic input, applicable version, side effects, whether actually run and evidence.
 - Diagrams/tables: diagram-text semantics, bounds/fonts/pagination, actual rendering scope and result.
 - Links: targets and anchors, reader reachability, remote scope not checked.

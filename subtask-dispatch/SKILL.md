@@ -1,8 +1,8 @@
 ---
 name: subtask-dispatch
-description: When the host allows dispatch and the task can close independently, split subtasks, reserve resources, dispatch and verify results, and handle unknown in-flight work and recovery. Does not dispatch automatically because there are several files or for the sake of concurrency.
+description: When dispatching independently closable subtasks under host permission, prepare a factual task brief, reserve resources, assign disjoint writes, receive evidence and confirm final execution state. Handle dispatch recovery without duplicating unknown in-flight work; task briefs preserve original requests and facts while proposal design belongs to plan-outline. Does not dispatch automatically for file count or concurrency alone.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Subtask dispatch and acceptance
@@ -19,6 +19,16 @@ Start from the current goal, approved scope, dependencies and acceptance:
 
 Without a goal/approval boundary, dispatch no implementation; read-only organisation may continue. Without resource-pool configuration, real run state or stop evidence, do not guess that capacity is free.
 
+## Task brief boundary
+
+A task brief carries the requester's original words with provenance, the dispatcher's separate understanding, verified background facts with sources, agreed decisions and explicit unknowns.
+Preserve goal, scope and acceptance; link the approved proposal or detailed design instead of rewriting it in the brief.
+Do not turn an assumption into a fact or prescribe a new solution, file split or implementation wording on the executor's behalf.
+An exact write boundary prevents conflicts; it does not dictate how to implement inside that boundary.
+Update the brief before resuming when requirements, decisions or facts change, and identify the changed sections.
+When original words and the brief conflict, retain both sources, report the conflict and pause only dependent actions.
+Missing approved design means the executor may perform only work already authorised by the request; a brief does not supply missing approval.
+
 ## Dispatch loop
 
 1. Give every task a stable logical ID, goal, minimal sources and exact artefacts; use the [task brief template](assets/task-brief.md) to state readable/writable scope, sole writer, acceptance, failure and stop conditions. Do not paste the whole history; whether context is inherited depends on host capability and task need.
@@ -34,7 +44,7 @@ Without a goal/approval boundary, dispatch no implementation; read-only organisa
 
 On recovery, read existing checkpoints, approvals and the task-to-handle mapping first and query in-flight work; context compaction, message interruption or a business block does not prove execution stopped. While the old writer may still be running stay read-only; hand over write permission only after a confirmed stop. Retries continue the logical task record; a new execution attempt gets its own handle, and existing usage is not counted twice.
 
-Output is the designated result files, a verifiable receipt and the necessary update to the current task status. The plan body belongs to `plan-design`, the user workbench and continuation status to `context-handoff`; consume only their locators and approvals, do not copy their templates. Without those packages use the project's existing contracts.
+Output is the designated result files, a verifiable receipt and the necessary update to the current task status. The overall proposal belongs to `plan-outline` and the detailed design to `plan-design`, the user workbench and continuation status to `context-handoff`; consume only their locators and approvals, do not copy their templates. Without those packages use the project's existing contracts.
 
 **Wrap-up cleanup**: containers, processes, temporary files and test data created by subtasks are listed with the receipt; on acceptance the dispatcher takes over unreclaimed items and handles them per the local resource cleanup rule of `task-implementation`. A subtask ending does not mean cleanup happened.
 

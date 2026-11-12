@@ -2,7 +2,7 @@
 name: cloud-api-integration
 description: Design or test cloud provider HTTP/SDK client boundaries, pagination, rate-limit retries, async operation state and resource normalisation. Use for wrapping an established API set and local synthetic verification; does not perform real cloud discovery, tests or operations, and does not automatically replace existing direct calls with an SDK.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Cloud API integration method

@@ -1,8 +1,8 @@
 ---
 name: verification-gate
-description: Before claiming something is done, fixed or passing, verify that the claim matches the candidate, the acceptance, the execution state and the evidence scope. Reuse evidence that is still valid and add only the necessary checks; does not invent a separate test strategy or automatically rerun the full suite.
+description: When independently verifying completion evidence, checking an acceptance claim, or about to report a task done, fixed or passing, bind the claim to its candidate, criteria, actual execution state and evidence scope. Reuse applicable evidence and close only relevant gaps; code analysis belongs to change-review, test design to test-strategy and release acceptance preparation to release-readiness. Does not grant approval or rerun the full suite automatically.
 metadata:
-  version: "0.1.0"
+  version: "0.1.2"
 ---
 
 # Claim and evidence verification

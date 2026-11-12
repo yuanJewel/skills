@@ -1,9 +1,13 @@
 # Plan review report
 
+Conclusion: {{pass / has blockers / pending evidence; one sentence on what it means for the next step}}
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 - Object: {{plan location, version/content identifier; identifiers before and after review and whether they match}}
 - Type: {{author self-check / independent review; reviewer and whether they took part in writing}}
 - Scope: {{goal, original requirements/approval source, evidence read; state the uncovered parts explicitly}}
-- Conclusion: {{pass / has blockers / pending evidence; one sentence on what it means for the next step}}
 
 ## Requirements and scope check
 

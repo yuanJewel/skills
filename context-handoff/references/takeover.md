@@ -1,6 +1,7 @@
 # Takeover: locate, recover, stop writes, continue
 
-Used after a user-designated takeover, session recovery or an execution-channel failure. The goal of takeover is to resume the same approved task; object location, execution liveness, write transfer and business acceptance are four different judgments.
+This is the single continuation and write-transfer procedure, including requests entering through `role-bootstrap` or `branch-lifecycle`.
+Use it after a user-designated takeover, session recovery or an execution-channel failure. The goal of takeover is to resume the same approved task; object location, execution liveness, write transfer and business acceptance are four different judgments.
 
 ## 1. Find the right old object
 
@@ -61,7 +62,7 @@ When files disagree with old receipts, record which assertion lapsed, the curren
 - Must at least associate the stable task with the actual execution handle, observation time, final state or coverage showing no remaining in-flight work.
 - Trusted host returns a verifiable final state -> cite the result.
 - The executor explicitly stops writing and hands over with a full in-flight list -> usable as evidence input; known tools are still checked per actual capability, so one "done" does not cover omissions.
-- The user says it has stopped -> clarify which objects are covered; uncovered child executions stay unknown.
+- The user says it has stopped -> use that evidence for the explicitly covered objects; ask only if the affected scope is unclear, and keep uncovered child executions unknown.
 - No control/query capability -> keep the gap honestly; do not invent a final state.
 
 **Natural completion**

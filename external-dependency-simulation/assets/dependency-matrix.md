@@ -1,5 +1,10 @@
 # Dependency simulation contract
 
+Conclusion: {{verdict_scope_and_limits}}
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 Filled in by the person responsible for implementation/testing, recording the actual public version and allowed boundaries.
 
 - Task, caller version, protocol version and source of independent expectations: {{identity}}

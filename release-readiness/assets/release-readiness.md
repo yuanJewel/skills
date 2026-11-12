@@ -1,6 +1,10 @@
 # Pre-release readiness recommendation
 
-Main recommendation: {{ready for human acceptance / needs fixes or more evidence / awaiting final human decision}}.
+Conclusion: {{ready for human acceptance / needs fixes or more evidence / awaiting final human decision}}.
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 Current candidate: {{actual content and artefact identity, environment; the version the user saw}}.
 Scope and prerequisites: {{acceptance source, go-live intent, necessary prerequisites}}.
 

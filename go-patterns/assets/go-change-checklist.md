@@ -1,5 +1,10 @@
 # Go change trade-offs and evidence
 
+Conclusion: {{verdict_scope_and_limits}}
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 - Goal / approved scope / candidate identity: {{task_reference}}
 - Minimum supported version, actual toolchain, dependencies and replacements: {{evidence; unknown items}}
 - Affected call chain and consumers: {{identity/permission/error boundaries}}

@@ -13,7 +13,7 @@ Read this page when a task cannot continue as expected. First save the recoverab
 | Out-of-scope discovery | No necessary dependency on this task's acceptance, or no write permission | Record fact, impact and location, hand to the authorised maintainer | Fixing files without write permission in passing, or forcing scope expansion |
 | External action needs permission not yet granted | Current authorisation does not cover the side effect | Complete reviewable preparation and follow the existing permission flow | Switching tool/execution channel to bypass the limit |
 
-A "plan error" needs evidence: for example task A promises an optional field while task B rejects empty values as required; or approval covers read-only queries while the plan schedules write-back. Provide the conflicting text and affected acceptance; do not use the vague "the approach is unreasonable". Plan body and approval handling go to `plan-design` / the existing decision flow; do not create a second body.
+A "plan error" needs evidence: for example task A promises an optional field while task B rejects empty values as required; or approval covers read-only queries while the plan schedules write-back. Provide the conflicting text and affected acceptance; do not use the vague "the approach is unreasonable". Overall proposal changes go to `plan-outline`, detailed-design changes to `plan-design`, and approval handling to the existing decision flow; do not create a second body.
 
 ## Quality of failure evidence
 

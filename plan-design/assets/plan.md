@@ -1,4 +1,4 @@
-# {{plan ID}}: {{goal name}}
+# {{plan ID}}: {{goal name}} detailed design
 
 > Template note: continue an existing plan and fill only the parts relevant to the task. Replace `{{...}}` with real values, named pending items or a reasoned "not applicable"; keep no meaningless placeholders. Small tasks may merge sections. A complete existing design is only verified and completed, never copied into a second plan. The plan records the design baseline; dynamic state stays at the project's existing location; no extra file is required.
 
@@ -10,7 +10,7 @@
 | Mode and status | {{design/review/implementation; draft/pending/approved scope etc., per evidence}} |
 | Workspace and project root | {{root given by user or host; name each root in multi-repo setups, never guess another project from cwd}} |
 | Single plan location and writer | {{current original location, owner; others submit deltas only}} |
-| Requirement baseline | {{original requirement location, date/version/content identity; approved requirements separated from suggestions}} |
+| Approved proposal baseline | {{approved proposal location/version/content identity; actual decision evidence; original requirements and suggestions distinguished}} |
 | Current status entry | {{existing status section/file or the section this plan designates; no duplicate status record}} |
 | Continuation basis (if any) | {{old task/phase, results, unfinished items, in-flight work and write-handover evidence}} |
 
@@ -24,7 +24,7 @@ Excludes: {{adjacent scope easily confused, and its impact on this work.}}
 | --- | --- | --- | --- |
 | A01 | {{user's original instruction or the approval original the project requires; never fabricate quotes}} | {{explicit candidate identity/scope; design only, or including implementation, etc.}} | {{effective/partially covering/pending; uncovered actions}} |
 
-Authorisation conclusion: {{which work may continue; which concrete actions lack basis and why. Authorised scope is not re-requested because a template was filled; original approvals are not rewritten.}}
+Authorisation conclusion: {{which detailed-design work may continue; which concrete actions lack basis and why. Authorised scope is not re-requested because a template was filled; original approvals are not rewritten.}}
 
 ## 2. Requirements, facts and design choices
 
@@ -38,9 +38,9 @@ Authorisation conclusion: {{which work may continue; which concrete actions lack
 
 Existing implementation and reuse: {{exact location, behaviour and version; capabilities that already exist, real gaps and the reuse method.}}
 
-Approach: {{key method, reasons, necessary candidate comparison and costs; routine details left to the executor.}}
+Implementation approach: {{decisions inside the approved direction; reasons and costs; routine details left to the executor.}}
 
-| D-ID | Real conflict needing a decision | Options, impact and recommendation | Blocked tasks / independently continuable parts | Decision basis |
+| D-ID | Conflict to return to the proposal author | Options, impact and recommendation | Blocked tasks / independently continuable parts | Decision basis |
 | --- | --- | --- | --- | --- |
 | D01 | {{only items affecting scope or implementation; write "none" and the verified scope otherwise}} | {{author recommendations do not pose as requirements}} | {{T-ID/concrete actions}} | {{pending or the actual user decision location}} |
 

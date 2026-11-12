@@ -10,6 +10,8 @@ Updated: {{date_time_timezone}}
 
 ### Q1 Decision: {{decision_title}} [{{requirement_id}}]
 
+Question: {{question}}; default: {{default_option}}; if no choice: {{consequence_of_no_choice}}.
+
 Recommended: {{option_number_and_reason}}.
 
 1. {{first_real_option_and_tradeoff}}

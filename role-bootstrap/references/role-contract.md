@@ -1,6 +1,6 @@
-# Role contract and continuation decisions
+# Role contract and matching decisions
 
-Read only the relevant section for an unfamiliar contract, role ambiguity, permission conflict or a named earlier session. What follows is the meaning required, not a demand that the project add YAML, a registry or directories; existing entries, role bodies, tasks and status files may each carry it.
+Read only the relevant section for an unfamiliar contract, role ambiguity or permission conflict. What follows is the meaning required, not a demand that the project add YAML, a registry or directories; existing entries, role bodies, tasks and status files may each carry it.
 
 ## 1. Is the contract sufficient
 
@@ -10,7 +10,7 @@ Read only the relevant section for an unfamiliar contract, role ambiguity, permi
 | Responsibilities and non-responsibilities | Whether the request falls under this role; avoid gaining project-wide operation rights by being called "owner". |
 | Inputs, processing steps and deliverables | Which material to read now, what work to do and where results actually go; the body should guide action, not merely describe a title. |
 | Writable scope and items that cannot be self-signed | Checked together with this approval, ownership and the sole writer; a contract's allowed scope is not the current file write seat and does not replace independent review or human decision. |
-| End and takeover conditions | When a phase is delivered, what must be preserved, when the writer may be transferred; the end of one response is not the end of the work. |
+| End conditions | Which result ends this responsibility; consume `context-handoff` for preservation and transfer conditions. |
 
 The current task separately supplies goal, mode, plan/phase/stable task identity, acceptance and approval source; do not copy them into the long-term role definition. A short consultation needs only enough goal and boundary to answer. Current state separately supplies session handle, results, open items, in-flight work and resource occupancy; role ID, task ID and host session handle cannot substitute for one another.
 
@@ -32,34 +32,22 @@ When only the role table claims write access while status shows another writer, 
 
 <a id="takeover"></a>
 
-## 3. Taking over a named earlier session
+## 3. Responsibility in a takeover request
 
-### Locate and recover
-
-1. Start with the stable session/task handle the user gave, or the specific project, role and phase, and look up the current index and status. With only a title, locate using the scope already given; with several candidates list the distinguishing project, phase, identity and known state and ask only for the specific target.
-   - No index or no result -> query the available host session list or existing continuation records by the given project/title/role, expanding only relevant candidates; recover directly when unique, confirm when still several.
-   - Capability and evidence both insufficient -> state the range searched and ask for minimal locating information; do not take over a similar task, do not sweep the whole account's chat bodies.
-2. Once the candidate is fixed, read its checkpoint and approval entry first, then the result sections the open items directly depend on; when a history-reading tool exists, read only the records needed to cover the gap. The old role description helps find the task but grants no historical account, private approval or full directory permission.
-3. The recovery list contains only: task/phase and approved version; whether result locations and current content match; done/not done; current writer; actual handles and liveness evidence of the old session, subtasks and tool/command executions; in-flight occupancy and accumulated usage so far; next step and takeover source. Reuse the existing status; do not copy the full plan or add a default handover file. Mark unknown usage as unknown; a session change does not reset it to zero.
-
-### Actions under incomplete evidence
-
-| Scene | What may continue | What it does not justify |
-| --- | --- | --- |
-| History tool absent, checkpoint and results present | Recover the verified scope from on-disk approval and current results, noting insufficient history coverage | Claiming to have read the original chat, or treating suggestions in a summary as approval |
-| No checkpoint, but clear approval and verifiable results | Read-only consolidation of existing evidence and concrete gaps; authorised work not dependent on old state may continue | Presuming all open items, that the writer has stopped, or that old operations failed |
-| Result content differs from the old receipt | Verify current files and available content identity; mark affected conclusions for re-check | Overwriting current content with an old "passed", or overwriting others' changes to restore an old candidate |
-| Old session unreachable, task response ended or execution state unknown | Read-only recovery; record in-flight work as pending verification, keep occupancy; continue non-conflicting work within resources | Releasing occupancy, seizing writes, retrying operations that may still run |
-| Old execution still running, no stop authorisation or control unavailable | Preserve evidence, report the conflicting write seat; continue non-conflicting work | Unauthorised stop, write seizure, duplicate execution, or waking/messaging along the way |
-| Stop authorised for the same scope and precise control available | Request stop of the named old execution, verify the final state of parent session, subtasks and related tools; transfer authority per approval once all have stopped | Treating acknowledgement, parent-session stop or partial success as a full stop; after failure/timeout keep the unknown occupancy |
-| Old writer and related in-flight work stopped, takeover scope explicit | Register the write transfer at the approved status location per project rules, then verify files and approval before continuing | Exceeding the named task, widening scope or inheriting historical special approvals |
-
-Stop evidence may come from a trusted host's current execution final state, a handover in which the executor explicitly stops writing and lists all in-flight work, or an on-site record with the same coverage; merely seeing "done", a process list without a certain name, or a long silence is not enough. When evidence covering old subtasks/tools cannot be obtained, keep them unknown. The user stating directly that something has stopped is usable input; still check which writers and operations it covers and do not generalise to unmentioned executions.
-
-Role bootstrap only completes the identity and continuation check; ongoing checkpoint maintenance follows the project's existing practice. Recovery per this page works without other skills; do not install tools to add features, auto-message across sessions or start new background listeners.
+A request to continue an old task may also assign a role.
+Match that responsibility using sections 1–2, without treating the old role title as current authorisation.
+Object location, history recovery, execution checks, stopping and write transfer are maintained solely in
+[context-handoff's takeover procedure](../../context-handoff/references/takeover.md).
+The `takeover` anchor above remains a routing entry; it contains no second recovery method.
+When recovery cannot be verified, role adoption may complete while conflicting execution remains paused under that procedure.
 
 ## 4. Registration and re-entry
 
 Deduplicate by real workspace identity, stable task and current session association, never by role display name alone. When symlinks point to the same real package or the same workspace entry, do not create a new identity either. The role registry records long-term role definitions; session registration records this instance; file status records the current write seat. The three may share one file but their semantics must stay separate.
 
-On a repeated call in the same session: reuse the role body if unchanged, but before every write or resumed execution read the minimal current writer, takeover and in-flight state. When the old session finds that responsibility has effectively transferred, stop new writes/executions to that file, preserve undelivered results, and report the delta at the approved record location; do not switch the writer back or blindly re-run. Handle own in-flight work according to real permission and control capability; with unknown responsibility stay read-only first. When task, role, version or writer changes, read the corresponding delta; when responsibility is unchanged reuse the current registration without adding duplicate entries. When the host handle is missing use the verified session association; if it is still unclear whether an instance exists, do not create a second record, verify the association first and keep non-conflicting work going. A takeover session keeps the old identity and the handover source; it does not impersonate the old session or rewrite historical attribution.
+On a repeated call in the same session, reuse an unchanged role body and current registration.
+When the task, responsibility or effective contract changes, read the relevant delta and re-evaluate the assigned scope.
+A missing host handle is unknown; verify the association before adding another record.
+Recovery, a revived old session and concurrent write-seat changes follow
+[context-handoff's takeover procedure](../../context-handoff/references/takeover.md).
+Do not restore write permission from a stale role record or impersonate the earlier executor.

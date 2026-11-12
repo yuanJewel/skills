@@ -1,5 +1,10 @@
 # Pipeline evidence
 
+Conclusion: {{real local execution, offline rendering, static reasoning kept separate; manual items such as real triggering/traffic switching}}
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 - Approved scope/source identity: {{job templates, macros, scripts, artefact/parameter snapshot}}
 - Local admission: {{server/test job prefix/agent node/workspace/cleanup responsibility}}
 - Tool matrix: {{JJB/Jenkins/Java/plugin versions and actual evidence}}
@@ -14,4 +19,3 @@
 - State tests: {{queued/running/cancelled/final state; duplicate/out-of-order/restart/missing callback}}
 - Isolation: {{resource scope of each approved agent node and evidence of no cross-contamination}}
 - Cleanup/in-flight: {{own resources only; executions not yet stopped}}
-- Conclusion: {{real local execution, offline rendering, static reasoning kept separate; manual items such as real triggering/traffic switching}}

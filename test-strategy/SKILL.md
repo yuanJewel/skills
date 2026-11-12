@@ -1,8 +1,8 @@
 ---
 name: test-strategy
-description: Choose test scope, assertions, fixtures and execution isolation from the behaviour and risk of the current change, and state the reasons for what is covered and what is not tested. Use to create or adjust a verification approach; language-specific test implementation, completion judgement and release ordering are handled by their dedicated methods.
+description: When acting as the tester or designing and executing a verification strategy for a change, choose test scope, assertions, fixtures and isolation from behaviour and risk, and explain coverage gaps. Language-specific case methods belong to go-testing, pytest-patterns and vue-testing; evidence judgement belongs to verification-gate and release acceptance ordering to release-readiness. Does not turn every small edit into a full suite.
 metadata:
-  version: "0.1.0"
+  version: "0.1.2"
 ---
 
 # Risk-driven test strategy

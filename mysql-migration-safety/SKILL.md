@@ -2,7 +2,7 @@
 name: mysql-migration-safety
 description: Design or review MySQL table, index, constraint, backfill and startup migrations; verify the actual version, application compatibility, locks, re-entrancy and failure recovery. Ordinary read-only queries do not start the migration procedure, and production SQL is never executed automatically.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # MySQL migration safety

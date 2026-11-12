@@ -11,6 +11,7 @@
 ## Branches
 
 A narrow probe known to be safe and approved runs directly.
+Recheck effects, target identity and output fields when the probe or environment version changes; an old admission does not cover changed semantics.
 Unknown semantics -> first check help/implementation or existing docs read-only (help itself still needs a trusted entry point); block only that probe.
 Confirmed side effects or out of scope -> reject, move to a safe alternative or keep the gap.
 When existing authorisation covers the same action, do not ask for confirmation again.

@@ -1,8 +1,8 @@
 ---
 name: task-implementation
-description: Execute an approved task; implement within the single write scope, compare expected against actual verification, record deviations and recover from checkpoints. Does not auto-escalate design or review requests into implementation.
+description: When acting as the writer of an authorised code, Skill or document change, implement within the sole write scope, compare expected and actual checks, record deviations and resume unfinished implementation from verified checkpoints. Proposal authoring belongs to plan-outline, detailed design to plan-design, session takeover to context-handoff and independent code verification to change-review; a design or review request grants no implementation permission.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Implementing per approved task

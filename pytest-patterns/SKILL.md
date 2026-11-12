@@ -2,7 +2,7 @@
 name: pytest-patterns
 description: Write, review and diagnose Python pytest cases, handling fixture lifecycle, parametrization, mocks, async and parallel isolation. Use for a defined testing task; do not convert every Python script to pytest, and do not install plugins automatically.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # pytest testing method

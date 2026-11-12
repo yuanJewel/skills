@@ -2,7 +2,7 @@
 name: ai-workspace-governance
 description: Establish, maintain or review AI working materials under a project-selected root. Keep a common core for governance, selective policy-change memory, knowledge, active plans, a user workbench and retention configuration; allow project extensions and archive accepted plans under one archive root. Ordinary retrieval, implementation and isolated archive runs use their existing methods.
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # AI workspace governance
@@ -38,9 +38,11 @@ Under the chosen root the following always exist once the root is initialised; t
 ├── user.md              user workbench: Q waiting on you, N in progress, P scheduled, E ended, for the current version
 ├── governance/          policy, operating rules, responsibilities, retention config, policy-change memory, optional roles
 ├── knowledge/           verified project facts and domain contracts
-├── plans/               active plans: <plan-id>/plan.md, status.md and attachments
+├── plans/               active plans: <plan-id>/requirements.md, details.md, tier-specific agent documents, status.md and attachments
 └── archive/             every archived original, superseded version and preserved backup; accepted plans under archive/plans/<plan-id>/
 ```
+
+New plan document sets use the tiers of `documentation-authoring`; existing plans keep their old filenames.
 
 `governance/` always carries `README.md`, `policy.md`, `collaboration.md`, `retention.yaml` and `memory/`; `roles/` is added only when the project maintains long-lived role contracts. Projects may add top-level directories for responsibilities the core does not cover (for example `maintenance/`, `sources/`, `testing/`, `runtime/`, `documents/`) and must declare each one in the root `README.md`. An extension never takes over a core responsibility: role contracts stay in `governance/roles/`, user policy adjustments stay in `governance/memory/`, and nothing is archived anywhere but `archive/`.
 

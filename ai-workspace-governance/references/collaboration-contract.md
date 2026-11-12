@@ -88,7 +88,9 @@ Entry lifecycle and delivery:
    Field 5 must explicitly list both alongside the result write scope; receiving an entry does not transfer the rest of plan status.
    From reception until hand-back, the original status writer pauses all writes to the entire status file; the receiver writes only this entry's State field and receipt section, and the original writer resumes after hand-back.
    A report-only receiver places any follow-up handover entry inside their receipt section.
-   The receiver writes the receipt below the entry, marks `Handed back (<time>)`, then stops writing that scope.
+   The receiver writes the receipt below the entry using the format rules of `documentation-authoring` agent documents:
+   Received / Result / Evidence / Gaps / Stopped writing, with times and timezone; Received includes the stage-limit confirmation.
+   The receiver marks `Handed back (<time>)`, then stops writing that scope. The receipt location and status write-transfer rules above are unchanged.
    Coordinate writes to the shared status file; the scope record is not an atomic lock and grants no writes to the reviewed candidate.
 5. **Authorisation**: the locating sentence only locates; the entry stays within current authorisation. Drafting is not issue or dispatch; the user forwards it.
 6. **Fallback**: unreadable project files (another machine, no access) -> paste the nine fields in full and mark the entry `Switched to pasted delivery`.

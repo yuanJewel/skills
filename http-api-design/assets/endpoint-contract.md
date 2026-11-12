@@ -1,5 +1,10 @@
 # Endpoint contract
 
+Conclusion: {{verdict_scope_and_limits}}
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 - Goal, approved scope, existing contract version: {{reference}}
 - method/path and caller: {{business action, resource scope, identity source}}
 - Success definition: {{sync completion/async acceptance, status and Location/operation_id}}

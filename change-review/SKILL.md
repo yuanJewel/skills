@@ -1,8 +1,8 @@
 ---
 name: change-review
-description: Review whether a specified candidate change meets requirements, correctness and project standards, binding the content identity of new files, modifications, deletions and generation sources. Use for delivery re-review or an explicit change review; does not replace implementation, release approval or a full-repository security audit.
+description: When independently verifying code or reviewing a specified implementation candidate, including a delivery re-review or the code part of acceptance, check requirements, correctness and project standards against pinned new, modified, deleted and generated content. Plan review belongs to plan-review, security analysis to code-security-review, and completion evidence to verification-gate; this review does not implement fixes or authorise release.
 metadata:
-  version: "0.1.1"
+  version: "0.1.3"
 ---
 
 # Candidate change review
@@ -30,7 +30,7 @@ Needed: project root, user-specified candidate scope, approved specification and
 5. After review, recapture and compare with the previous manifest. When content or scope changed, analyse affected paths and dependencies, invalidate the corresponding conclusions and re-review; before that analysis, never call the whole package passed.
 6. Use the [review receipt](assets/review.md) to summarise both axes, actual runs/static analysis/unverified items and the candidate identity. With no findings write "no confirmable issue found in this scope"; with an empty scope write "no reviewable candidate", which does not mean all requirements are implemented.
 
-Review authorisation does not include fixing, Git writes, running generators or releasing. Even when an existing task authorises fixes, re-pin the candidate after modification. Sensitive boundaries needing a specialised review may combine with security-review; admission of verification evidence may combine with verification-gate; a simple review needs no other package installed.
+Review authorisation does not include fixing, Git writes, running generators or releasing. Even when an existing task authorises fixes, re-pin the candidate after modification. Sensitive boundaries needing a specialised review may combine with code-security-review; admission of verification evidence may combine with verification-gate; a simple review needs no other package installed.
 
 ## Recovery, resources and examples
 

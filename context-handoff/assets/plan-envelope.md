@@ -1,5 +1,7 @@
-<!-- Merge the locating header below into the existing plan; use existing equivalent fields directly and add no file.
-The plan's requirements, approach, tasks, dependencies, verification, budget and failure-recovery body are provided solely by plan-design's assets/plan.md.
+<!-- Use only when no task document set is adopted. With a document set, use the requirements/details locating line in the status template instead.
+Merge the locating header below into the existing plan; use existing equivalent fields directly and add no file.
+The overall proposal and requirements format belong to plan-outline; detailed implementation tasks, dependencies, verification and recovery belong to plan-design.
+Use the existing authoritative body for the current phase rather than combining their templates into this locating header.
 This envelope does not copy that content and does not replace the approval original. Delete this note before delivery. -->
 
 Plan: {{stable plan ID and readable name}}

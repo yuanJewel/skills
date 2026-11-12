@@ -2,7 +2,7 @@
 name: container-image-management
 description: Plan, execute or review container image builds, cross-registry sync, Harbor uploads, multi-platform manifest list verification and image retention cleanup. Use for artefact identity and distribution tasks; does not cover business deployment traffic switching, local Compose failures or the identically named Harbor benchmarking tool.
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # Container image management

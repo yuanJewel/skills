@@ -79,8 +79,9 @@ Change the definition only in its owner; the links below locate the existing con
 | Concept | Owner package | Anchor or page |
 | --- | --- | --- |
 | Local resource cleanup | `task-implementation` | [Cleanup](../../task-implementation/references/cleanup.md) |
-| Plan template and boundaries, recovery, estimates and review | `plan-design` | [Template](../../plan-design/assets/plan.md); [boundaries](../../plan-design/references/task-boundaries.md#boundaries), [recovery](../../plan-design/references/task-boundaries.md#recovery), [estimates](../../plan-design/references/task-boundaries.md#estimates), [review](../../plan-design/references/task-boundaries.md#review) |
-| Takeover flow | `role-bootstrap` | [Takeover](../../role-bootstrap/references/role-contract.md#takeover) |
+| Overall proposal, requirement format and acceptance boundaries | `plan-outline` | [Proposal entry](../../plan-outline/SKILL.md) |
+| Detailed-design template, implementation boundaries, recovery, estimates and review | `plan-design` | [Template](../../plan-design/assets/plan.md); [boundaries](../../plan-design/references/task-boundaries.md#boundaries), [recovery](../../plan-design/references/task-boundaries.md#recovery), [estimates](../../plan-design/references/task-boundaries.md#estimates), [review](../../plan-design/references/task-boundaries.md#review) |
+| Session takeover and write handover | `context-handoff` | [Takeover](../../context-handoff/references/takeover.md) |
 | Verification status meanings | `verification-gate` | [Statuses and wording](../../verification-gate/SKILL.md#statuses-and-wording) |
 | Candidate content identity and manifest script | `change-review` | [Candidate manifest](../../change-review/scripts/candidate-manifest.py) |
 | History retention and archive verification | `archive-maintenance` | [Retention and references](../../archive-maintenance/references/retention-and-references.md) |

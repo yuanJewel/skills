@@ -1,6 +1,7 @@
 # Interruption continuation and actual recovery
 
-Recover only from this batch's manifest, confirmed results and current authorisation. Without a manifest, never conclude "already copied" or "deletable" from similar file names. First confirm whether an old copy/pointer-change/move-out action is still running; if its final state is unknown, stay read-only and contact the original owner; do not start a writer on the same target.
+Recover only from this batch's manifest, confirmed results and current authorisation. Without a manifest, never conclude "already copied" or "deletable" from similar file names. Use `context-handoff` to verify whether an old copy, pointer-change or move-out action still runs and who currently owns writes.
+An unknown final state keeps the conflicting target read-only; this page resumes file recovery only after those continuation conditions hold.
 
 ## Continue from the breakpoint
 

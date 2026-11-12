@@ -50,9 +50,9 @@ Historical originals are not rewritten to fit a new structure. A frozen approval
 
 **Each topic file keeps**, in this order:
 
-1. Current rule — one short paragraph, the distilled requirement as it now stands, with a link to the authoritative current text.
-2. Basis — for each adjustment that still matters: date and source location, the minimal verbatim words that carry the decision, the distilled requirement, a one-line reason (what was adopted, why, what it affects or leaves open), and the confirmation state.
-3. Open points — only those that need the user's decision and belong to this topic.
+1. Open points — only those that need the user's decision and belong to this topic.
+2. Current rule — one short paragraph, the distilled requirement as it now stands, with a link to the authoritative current text.
+3. Basis — for each adjustment that still matters: date and source location, the minimal verbatim words that carry the decision, the distilled requirement, a one-line reason (what was adopted, why, what it affects or leaves open), and the confirmation state.
 
 Mark verbatim words, summary, AI judgment and user confirmation separately. An unconfirmed AI judgment is not an effective constraint. Quote accurately and only the necessary part; never label a paraphrase as a quotation; when the original wording is unavailable, state the gap.
 
@@ -63,6 +63,9 @@ Merge instead of appending: when the same requirement is restated, update the cu
 ```markdown
 # Git operations
 
+## Open points
+None.
+
 ## Current rule
 The AI runs only read-only Git commands in this repository; all writes are done by the user.
 Authoritative text: ../../maintenance/release.md section 6 [example; replace per project].
@@ -72,8 +75,6 @@ Authoritative text: ../../maintenance/release.md section 6 [example; replace per
   Distilled: no add/commit/tag/push/checkout; log/status/diff/show allowed.
   Reason: the user owns commit history and version tags. Confirmed by user.
 
-## Open points
-None.
 ```
 
 ## 4. Placing a new requirement

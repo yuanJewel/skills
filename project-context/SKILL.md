@@ -2,7 +2,7 @@
 name: project-context
 description: When entering a project, switching modules, restoring context, or hitting missing material and conflicting rules, locate the minimum necessary material, verify source and currency, and return traceable facts and gaps. Ordinary concept questions do not scan the project; checkpoint persistence and handover belong to another package.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Project material retrieval

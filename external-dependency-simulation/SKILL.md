@@ -2,7 +2,7 @@
 name: external-dependency-simulation
 description: Design and verify local synthetic stubs for external HTTP, SDK or messaging calls, covering contract, state, failure and recovery. For isolated development and testing; does not prove end-to-end compatibility with real cloud or external services.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # External dependency simulation

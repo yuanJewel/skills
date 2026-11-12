@@ -1,5 +1,10 @@
 # Webhook coverage and boundaries
 
+Conclusion: {{event contract, Git protocol, real GitLab each separately; no external registration/tunnel}}
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 - Approved scope/source candidate/actual GitLab version: {{evidence}}
 - Authentication mode and route: {{token/signature/controlled migration; basis for capability and timeliness}}
 - Allowed events/project/ref/caller permissions: {{existing contract; unknown items}}
@@ -14,4 +19,3 @@
 | Git boundary | {{path/alias/redirect/SSH}} | {{approved synthetic service only}} | {{admitted/rejected}} | {{forbidden external items}} |
 
 - In-flight/recovery: {{unknown initiations queried first, dedup state not cleared}}
-- Verdict: {{event contract, Git protocol, real GitLab each separately; no external registration/tunnel}}

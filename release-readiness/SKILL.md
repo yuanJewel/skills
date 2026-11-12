@@ -1,8 +1,8 @@
 ---
 name: release-readiness
-description: When the user is preparing to go live, move from a pinned candidate, reviews and local full-suite evidence into human acceptance, handle acceptance changes and give a pre-release recommendation. In ordinary phases it only assesses the current state and does not start a full suite automatically; this skill does not release, cut over traffic or replace the user's final decision.
+description: When assessing release acceptance readiness for a pinned candidate, relate reviews, test evidence, human acceptance and residual risks and give a pre-release recommendation. A go-live preparation request enables the agreed full-suite ordering; ordinary phase acceptance uses only relevant evidence. General code verification belongs to change-review and claim checking to verification-gate; this method does not release, switch traffic or replace the human decision.
 metadata:
-  version: "0.1.0"
+  version: "0.1.2"
 ---
 
 # Pre-release readiness check

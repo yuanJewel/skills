@@ -1,5 +1,10 @@
 # E2E evidence
 
+Conclusion: {{verdict_scope_and_limits}}
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 Goal and independent expectations: {{critical journey, rejection/failure, browser-specific conditions}}.
 Candidate/environment: {{allowed addresses, front-end/back-end artefacts, Node/Playwright/runner/browser versions}}.
 Level of proof: {{browser + mocked API/real local chain; stubs and the boundaries that cannot be proven}}.

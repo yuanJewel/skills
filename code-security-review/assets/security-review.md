@@ -1,9 +1,13 @@
 # Security review result
 
+Conclusion: `{{conclusion}}` (no substantive findings / issues to fix / key evidence insufficient); limited to this review's coverage.
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 - Candidate: `{{scope}}`, `{{content_identifier}}`, `{{identical_before_and_after}}`.
 - Original requirements and constraints: `{{security_contract}}`, `{{identity_and_data_classification}}`, `{{permitted_environments}}`.
 - Evidence type: `{{evidence_types}}` (source analysis / synthetic run / authorised observation); tools and versions: `{{tools_and_versions}}`; unverified: `{{unverified_items}}`.
-- Conclusion: `{{conclusion}}` (no substantive findings / issues to fix / key evidence insufficient); limited to this review's coverage.
 
 ## Boundaries and outputs
 

@@ -6,6 +6,7 @@ Do not attach a per-round ledger; key old checkpoints, approval originals and ev
 
 Status revision: {{project's existing revision identifier}}; updated: {{time with timezone}}
 Plan/phase: {{stable plan and phase ID}}; body: {{entry and relevant sections}}
+Requirements: {{requirements_document_and_approved_version}}; details: {{details_document}}
 Approval: {{original entry, effective version/content identity, scope; suggestions/unapproved stated explicitly}}
 Sole status writer: {{responsible identity and current host session association}}
 Latest checkpoint: {{this identifier, save time, complete or concrete gaps}}
@@ -19,6 +20,17 @@ Latest checkpoint: {{this identifier, save time, complete or concrete gaps}}
 State maps the project task register's backlog / scheduled / started / ended (including cancelled) under [Workbench rules](../references/workbench.md).
 Stage commitment records the proposed/confirmed limit, confirming executor and absolute completion time; user waits are untimed.
 Old records lacking either field mean unknown: locate the task register and confirmation, never infer ended or permission to start.
+
+## Verification status
+
+| V | Status | Evidence | Checked |
+| --- | --- | --- | --- |
+| {{v_id_from_details}} | {{not_run_pass_fail_blocked_manual}} | {{report_location}} | {{time_with_timezone}} |
+
+<!-- Status words are fixed: not run / pass / fail / blocked / manual; unknown stays unknown.
+Design changes are logged in the details document, not here.
+With a document set, the requirements/details header locates it instead of a separate plan-envelope lookup.
+Old records without this table have unknown verification status; do not infer a pass. -->
 
 ## Handovers
 

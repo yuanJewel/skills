@@ -11,3 +11,4 @@ No script from the original work was copied.
 ## Modification record
 
 - 2026-10-09: 0.1.0 initial public version, content as above.
+- 2026-10-29: 0.1.1 moves the report conclusion and decisions needed to the template header; adopted source content unchanged.

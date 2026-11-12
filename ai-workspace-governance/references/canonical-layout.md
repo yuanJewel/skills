@@ -21,7 +21,9 @@ Read this page when creating, restructuring or reviewing a material root. It def
 ├── plans/
 │   ├── README.md             active plan index
 │   └── <plan-id>/
-│       ├── plan.md           the single plan body
+│       ├── requirements.md   decisions, structure, outline and verbatim requirements
+│       ├── details.md        design, verification points and change list
+│       ├── technical.md      agent documents by tier: technical, build, test, acceptance, delivery
 │       ├── status.md         execution facts: writers, candidates, evidence, next step
 │       ├── decisions/        actual approvals, when there are any
 │       ├── reviews/          independent review reports, when there are any
@@ -36,6 +38,9 @@ Read this page when creating, restructuring or reviewing a material root. It def
 Fixed: the four top-level core directories, the two root files, the five governance items (`README.md`, `policy.md`, `collaboration.md`, `retention.yaml`, `memory/`) and the plan paths. Optional: `governance/roles/`, named policy pages, plan attachment directories (create them when material exists, not before), extension directories.
 
 On initialisation, create the core and its indexes; write real contracts where the project has them and an explicit "not configured" line where it does not. Do not fill the skeleton with sample tasks, sample approvals or sample retention periods.
+
+New plans use the document set and tier rules of `documentation-authoring`.
+Agent sections are combined or split by tier; existing plans keep their old filenames.
 
 ## 2. What each place holds and must not hold
 

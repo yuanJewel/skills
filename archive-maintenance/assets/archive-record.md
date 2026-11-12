@@ -1,5 +1,11 @@
 # Archive and recovery record: {{batch_or_version}}
 
+Conclusion: {{verdict_scope_and_limits}}
+Decisions needed: {{question_default_and_consequences_or_none}}
+Recorded: {{time_with_timezone}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 <!-- The user fills in this batch's actual data and deletes instructions and non-applicable items; this file is not the user workbench or plan body.
 A confirmed record is frozen; additions and corrections go into a new record with lineage. Do not treat template placeholders as actual verification. -->
 

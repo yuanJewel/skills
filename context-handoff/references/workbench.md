@@ -37,6 +37,7 @@ Unknown origin -> use `[Origin unregistered]` and register that gap in the task 
 Collect every real user dependency: decisions, result acceptance and manual operations the agent cannot execute.
 Number entries Q1, Q2 and so on, and mark the type `Decision`, `Acceptance` or `Operation`.
 Do not manufacture approval requests for work already authorised, or demand acceptance when the task does not require it.
+The first line of each decision gives the question, default and consequence of no choice.
 Decision items give a recommendation with reasons, real numbered alternatives (1, 2, 3) and an exact choice the user can make by number.
 Keep all six decision-basis rows from the template: scope, why now, affected artefacts, verification/recovery, time/resources and consequences.
 The user must be able to decide from this page; links provide evidence, not missing reasoning.

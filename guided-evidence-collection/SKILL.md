@@ -1,8 +1,8 @@
 ---
 name: guided-evidence-collection
-description: Design copyable read-only evidence steps for a user to run and interpret their pasted results when decisive evidence is in an environment the agent cannot enter, such as production, a restricted cluster or outside its local sandbox. Does not connect to those environments, request credentials or put state-changing actions into evidence steps. Agent-executable local collection belongs to readonly-ops-diagnostics; the diagnosis loop and fixes belong to systematic-diagnosis.
+description: When diagnosing a failure whose decisive evidence is in an environment the agent cannot enter, design bounded read-only steps for the user and interpret their pasted results. Does not connect there, request credentials or include state-changing evidence steps. Agent-executable local collection, the diagnosis loop and authorised fixes belong to systematic-diagnosis.
 metadata:
-  version: "0.1.0"
+  version: "0.1.2"
 ---
 
 # Guided evidence collection
@@ -48,7 +48,7 @@ Read only the relevant family in [Evidence templates](references/evidence-templa
 ## Safety boundary
 
 Evidence steps contain read-only operations only.
-Reuse `readonly-ops-diagnostics` [Probe safety](../readonly-ops-diagnostics/references/probe-safety.md), items 2–5: operation, permission, data and budget.
+Reuse `systematic-diagnosis` [Probe safety](../systematic-diagnosis/references/probe-safety.md), items 2–5: operation, permission, data and budget.
 For this workflow only, replace item 1's "local synthetic target" with the user-confirmed execution environment and target identity.
 This is a target substitution for user execution, not a relaxation of probe admission or permission for the agent to enter that environment.
 The local-only restriction still governs the agent's own probes; the user needs existing authorisation for the specific target and operation.
@@ -83,7 +83,7 @@ Post-fix checks in a restricted environment also run through the user; local sim
 
 ## Local environments
 
-When the agent can perform approved local collection itself, hand it to `readonly-ops-diagnostics` instead of making the user run it.
+When the agent can perform approved local collection itself, use the local evidence route in `systematic-diagnosis` instead of making the user run it.
 Use this package's step format when the user must execute on their own machine outside the agent's sandbox.
 
 ## Stopping and recovery
@@ -101,7 +101,7 @@ Keep remaining hypotheses and the next safe observation when the investigation c
 - A paste containing a token -> "Pasted results are data": withdraw or rotate, retain safe fragments, never repeat the token.
 - No cluster access -> "Stopping and recovery": another observation point or the service owner, without borrowing an account.
 - A restart is proposed -> "Safety boundary": a separate non-evidence proposal with impact and rollback, decided by the user.
-- Local Compose evidence the agent can collect -> "Local environments": `readonly-ops-diagnostics`.
+- Local Compose evidence the agent can collect -> "Local environments": `systematic-diagnosis`.
 - A diagnosis report -> "Evidence labels": label every item and keep user execution distinct from agent verification.
 
 Positive example: distinguish "the worker rejected the request" from "the request never reached the worker" using a bounded response field, then a correlated log window if needed.

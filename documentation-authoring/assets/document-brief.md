@@ -2,6 +2,8 @@
 
 Fill in only what the task has not yet made clear; cite complete existing inputs directly instead of asking again mechanically.
 
+- Document: {{document_in_set_or_standing}}
+- Tier: {{tier_and_reason}}
 - Reader and post-reading goal: `{{reader_role}}`, `{{post_reading_goal}}` (learn / do / look up / understand).
 - Primary type: `{{document_type}}` (tutorial / how-to guide / reference / explanation); supporting content linked at `{{supporting_content_locations}}`.
 - Scope: `{{included_content}}`; excluded: `{{excluded_content}}`; version/environment: `{{applicable_version_or_environment}}`.

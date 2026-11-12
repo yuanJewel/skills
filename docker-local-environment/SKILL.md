@@ -2,7 +2,7 @@
 name: docker-local-environment
 description: Set up, diagnose or clean up local Docker/Compose environments for development and testing, managing dependency readiness, resources and parallel isolation. Production operations, remote Docker endpoints and release decisions are out of scope for this package.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Local container environment

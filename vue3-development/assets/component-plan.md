@@ -1,5 +1,10 @@
 # Component change and results
 
+Conclusion: {{verdict_scope_and_limits}}
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 Target user action/expectation: {{concrete input -> action -> observable result}}.
 Existing contracts/versions: {{Vue, UI library, API, routing, permissions, time; unknown items}}.
 Scope and candidate: {{files/components, consumer contracts kept, sole writer}}.

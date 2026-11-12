@@ -1,8 +1,8 @@
 ---
 name: plan-review
-description: Review a designated design or pre-approval plan against the original requirements, checking scope, architecture, quality, testing and performance, and report evidence-backed blockers and unknowns. Does not implement the plan and does not write a second plan on the author's behalf.
+description: When independently reviewing an overall proposal, plan outline or detailed design before its next approval or implementation step, check original requirements, decisions, interfaces, existing facts, safety and measurable acceptance. Report evidenced blockers and unknowns; proposal authoring belongs to plan-outline, detailed design to plan-design, and implementation review to change-review.
 metadata:
-  version: "0.1.0"
+  version: "0.1.2"
 ---
 
 # Plan review
@@ -45,7 +45,7 @@ keep the current results and the exact version, suspend conclusions that depend 
 The report states the missing evidence, its impact and the recovery condition; do not create a new plan to fill the gap.
 For conflicting rules, list both locations and their applicable scope and hand them to the existing decision process; necessary checks that are already explicitly authorised are not asked again.
 
-The output is an independent review report and a locatable issue list; the plan body stays with `plan-design`.
+The output is an independent review report and a locatable issue list; the overall proposal stays with `plan-outline` and the detailed design with `plan-design`.
 Current status/user pending decisions consume the conclusion through `context-handoff`; this package builds no separate user workbench.
 Without the companion packages, follow the project's existing contract.
 

@@ -1,5 +1,10 @@
 # Deployment and recovery runbook
 
+Conclusion: {{verdict_scope_and_limits}}
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 Target/executor and boundary: {{local rehearsal or manual real operation; existing approval reference}}.
 Candidate/target/previous version: {{immutable artefact, configuration structure, schema/messages, target set}}.
 Strategy and rationale: {{current topology, capacity, downtime, RTO/RPO, mixed-version preconditions}}.

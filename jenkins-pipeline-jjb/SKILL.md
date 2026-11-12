@@ -2,7 +2,7 @@
 name: jenkins-pipeline-jjb
 description: Write or review JJB YAML, Pipelines, plugin compatibility and the Jenkins job state loop, verifying rendering, CPS, queue, cancellation and callbacks layer by layer; run test jobs only in an approved isolated local environment and never auto-publish to or modify a real Jenkins. Deployment strategy and traffic switching belong to deployment-patterns, GitLab webhook receiving to gitlab-webhook-local-git, image build and push to container-image-management, local Compose environments to docker-local-environment.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # JJB and Pipeline

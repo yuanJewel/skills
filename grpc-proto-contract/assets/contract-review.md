@@ -1,10 +1,14 @@
 # Protocol contract review
 
+Conclusion: {{compatible within scope / depends on release order or value range / breaking / insufficient context}}
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 How to fill in: trim this template to the changes at hand; an existing review artefact may add the equivalent fields. Unfilled items are not evidence of a pass; for items not involved write not applicable with the basis. All results come from actual observation, never back-filled from expectations. This template is an adaptation of the four-dimension method plus an own-authored record structure; license scope is in the package NOTICE.
 
 ## Verdict and scope
 
-- Verdict: {{compatible within scope / depends on release order or value range / breaking / insufficient context}}
 - Degree of verification: {{static inference, actual run coverage and unverified boundaries}}
 - Task/approved scope/writer: {{goal, mode, changeable declarations and generated targets}}
 - Old schema/descriptor: {{identifier, release basis, imports/options}}

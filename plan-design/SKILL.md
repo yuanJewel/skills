@@ -1,17 +1,27 @@
 ---
 name: plan-design
-description: Turn a clear requirement into an implementable, hand-over-ready multi-step plan with files, interfaces, dependencies, acceptance and budget; when a complete design exists, verify it and fill gaps. Ordinary Q&A or low-risk small changes do not force a full plan, and this grants no requirement-change or execution permission.
+description: When writing detailed design from an approved proposal, expand settled scope into exact files, interfaces, independently acceptable tasks, failure recovery and executable verification. Reuse a sufficient existing design. Overall proposals and boundary direction belong to plan-outline, independent design review to plan-review, and implementation to task-implementation.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
-# Implementation plan design
+# Detailed design
 
-Produce the single plan from which key decisions need not be guessed again. Follow the project's existing plans, directories, roles and approval rules; do not treat suggestions as user requirements.
+Expand the approved proposal into one implementable detailed design.
+Overall direction, scope, external agreements and proposal decisions belong to [plan-outline](../plan-outline/SKILL.md).
+Follow the project's existing documents, directories, roles and approval rules; do not treat suggestions as user requirements.
 
 ## 1. Obtain minimal input
 
-From the workspace, task and evidence chosen by the user take: requirement version and authorisation, facts and constraints, existing design, relevant implementation/interfaces, writer, acceptance and resources. Read per task; a missing item blocks only the decisions depending on it, other authorised design continues.
+Take these inputs from the task entry and relevant evidence:
+
+- Approved proposal location, version and actual decision source.
+- Requirement baseline, constraints and external agreements.
+- Existing detailed design and relevant implementation/interfaces.
+- Sole writer, writable scope, acceptance and resource assumptions.
+
+Missing approval or an unresolved direction -> return the dependent choice to the proposal author; continue only independent authorised design.
+A small task may use the user's explicit settled instruction as its proposal baseline; do not create a separate proposal merely to satisfy a template.
 
 Use stable requirement IDs to separate user requirements, author suggestions, verified facts and assumptions pending verification, each with source location, date or version. Separate the user's proposed solution from the problem to solve; suggestions state benefit, cost and whether scope changes, and are never silently promoted to approved requirements.
 
@@ -19,9 +29,9 @@ Verify an existing design against the contract below first. When sufficient, ref
 
 ## 2. Make implementation decisions
 
-1. **Fix goal and boundaries.**
+1. **Preserve the approved goal and boundaries.**
    - What: map each requirement to an observable result; state what is excluded and which users and data are affected; verify existing implementation and reuse paths, separating "already exists" from "to be added".
-   - Missing branch: key fact without evidence -> keep pending; real requirement conflict, scope growth or incompatible constraints -> state the conflict and options and clarify first, continue the independently doable part.
+   - Missing branch: key fact without evidence -> keep pending; conflict with the proposal, scope growth or incompatible constraints -> state the conflict and affected work and return it to the proposal author; do not amend the approved proposal yourself.
    - Artefact: requirement-to-observable-result mapping, scope boundary and pending list.
 2. **Fix files and contracts.**
    - What: list exact add/modify/verify paths and responsibilities under the real project root, marking candidate new paths; record consumed and produced interfaces, types and business semantics, with one shared contract definition across modules.
@@ -41,7 +51,7 @@ Verify an existing design against the contract below first. When sufficient, ref
    - Stop condition: an estimate is not a commitment or deadline; work does not end on its own because the estimate was exceeded.
    - Artefact: hour ranges, resource assumptions and elapsed time in section 7 of the plan template.
 
-When creating or supplementing content use the relevant parts of the [plan template](assets/plan.md); small tasks may merge sections and need no separate file. Placeholders in the template are replaced with current facts, explicit pending items or a reasoned "not applicable".
+When creating or supplementing detailed design use the relevant parts of the [design template](assets/plan.md); small tasks may merge sections and need no separate file. Placeholders in the template are replaced with current facts, explicit pending items or a reasoned "not applicable".
 
 ## 3. Self-check against the requirements
 
@@ -51,7 +61,7 @@ Go back to the original requirements rather than only reading your own plan: tra
 
 ## 4. Delivery and continuation conditions
 
-Deliver the single plan location/version, continuable scope, real open items and next step. The approval record points to the actual user instruction or the approval original the project requires, stating covered tasks, version and conditions; author suggestions, review comments and silence never pose as approval. Keep original approval evidence; later changes state which tasks and old conclusions they affect.
+Deliver the single detailed-design location/version, its approved proposal baseline, continuable scope, real open items and next step. The approval record points to the actual user instruction or the approval original the project requires, stating covered tasks, version and conditions; author suggestions, review comments and silence never pose as approval. Keep original approval evidence; later changes state which tasks and old conclusions they affect.
 
 With design authorisation only, deliver the design; with existing implementation authorisation and unchanged scope, candidate and constraints, continue — do not mechanically request approval because this skill generated a plan. Execution follows the method the user already chose; this skill forces no dispatch, Git, installation or external operations. New authorisation is obtained only when a concrete action really exceeds current authorisation, after completing a reviewable design. One continuous-execution authorisation does not become a default no-approval rule for other projects.
 
@@ -62,6 +72,6 @@ Usually use `normal/high`; for complex independent technical judgment propose th
 ## Sources
 
 1. Pinned source: [SP02 writing-plans](https://github.com/obra/superpowers/blob/8ca22dba9a94f28898bbce59f2537ff4d87c747d/skills/writing-plans/SKILL.md).
-2. Adapted exact files/interfaces, independent acceptance granularity and requirement cross-check; source tracking, single plan, authorisation continuation and budget contract are own-authored for this package.
+2. Adapted exact files/interfaces, independent acceptance granularity and requirement cross-check; source tracking, single detailed design, proposal boundary, authorisation continuation and budget contract are own-authored for this package.
    Dropped fixed paths, step-by-step commits, worktrees, TDD everywhere and mandatory second approval.
 3. License: shipped with the package as [LICENSE-SP.txt](LICENSE-SP.txt) (SP, MIT); library-wide third-party summary in the root [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md). Copy the license file along when copying this package alone.

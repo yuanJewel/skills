@@ -51,4 +51,4 @@
 
 - Batch backup: {{archive_path}}; identity {{sha256}}; restore check {{result_and_time}}.
 - Reference updates: {{files_updated}}; left frozen: {{historical_files}}.
-- Unverified or pending: {{items_with_reason}}.
+- Unverified or pending: {{items_with_reason}}. Decisions needed go to requirements section 1; record its location here: {{requirements_decision_location_or_none}}.

@@ -1,5 +1,10 @@
 # Authentication, authorisation and revocation acceptance template
 
+Conclusion: {{list_format_check_static_reasoning_protocol_synthetic_verification_unverified_separately}}. Resource ownership/cleanup evidence: {{evidence}}; items not covered against a real directory: {{uncovered_items}}; do not record passwords, tokens or real directory entries.
+Decisions needed: {{question_default_and_consequences_or_none}}
+
+Track open items in requirements section 1 or the status file's unfinished column.
+
 Roles/categories written as `{{...}}` in the table are placeholders, replaced per the project contract; reader-one, writer-one, readers and writers are synthetic directory identities.
 
 Contract version/basis: {{contract_version_basis}}; directory product/schema: {{directory_product_schema}}; stable key/directory source: {{stable_key_directory_source}}.
@@ -18,5 +23,3 @@ Authentication negative cases: empty username/empty password, wrong password, us
 Sync negative cases: same name with different key, DN change with same key, cycle/depth limit, repeated cookie, missing attribute, late old epoch.
 Revocation timeline: directory change -> discovery -> authoritative version update -> requests on each node -> cache invalidation; record the time of each step and how existing requests were handled. Distinguish the maximum propagation window from actual measurement; never fill in "instant".
 Bypass verification: calling the API directly, swapping resource IDs, bulk/export/download, forged body role, writes to unauthorised fields. Without actual tenant isolation, verify by global category; if the contract defines {{approval_role}}, verify its approval separately; do not fabricate tenant tests.
-
-Conclusion: {{list_format_check_static_reasoning_protocol_synthetic_verification_unverified_separately}}. Resource ownership/cleanup evidence: {{evidence}}; items not covered against a real directory: {{uncovered_items}}; do not record passwords, tokens or real directory entries.

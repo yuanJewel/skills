@@ -2,7 +2,7 @@
 name: playwright-e2e
 description: Use Playwright to verify critical user journeys, browser-specific behaviour or a local front-end/back-end chain, handling reliable waits, mock boundaries, parallel isolation and failure evidence. Do not grow a single-function test into E2E, and do not treat mocked APIs as verification of the real backend.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Playwright end-to-end verification

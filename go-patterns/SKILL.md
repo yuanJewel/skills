@@ -2,7 +2,7 @@
 name: go-patterns
 description: Handle interfaces, errors, package boundaries, concurrency and resource lifecycle in Go implementation or review, choosing by the actual toolchain and existing patterns. Pure documentation or mechanical formatting changes need no expansion.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Go implementation trade-offs
