@@ -12,3 +12,5 @@ No script from the original work was copied.
 
 - 2026-10-09: 0.1.0 initial public version, content as above.
 - 2026-10-29: 0.1.1 moves the report conclusion and decisions needed to the template header; adopted source content unchanged.
+
+- 2026-12-16: 0.1.2 condensed the method and moved provenance details to the shared index.

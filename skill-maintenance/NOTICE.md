@@ -13,3 +13,5 @@ Modifications: the method was rewritten and reorganised; adopted progressive dis
 - 2026-10-11: 0.1.1 added the authoring checklist and external Skill source evaluation guidance.
 
 - 2026-11-11: distinguish proposal and detailed-design owners, clarify writing and acceptance triggers, and update the sole-authority checklist.
+
+- 2026-12-16: 0.1.3 condensed the method and moved provenance details to the shared index.

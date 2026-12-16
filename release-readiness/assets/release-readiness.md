@@ -11,7 +11,7 @@ Scope and prerequisites: {{acceptance source, go-live intent, necessary prerequi
 | Evidence category | Criteria/applicability | Source and candidate | Result and gaps |
 | --- | --- | --- | --- |
 | Review/known defects | {{scope}} | {{record}} | {{valid conclusion or pending fix}} |
-| One local full suite | {{expected set and environment}} | {{shard/final-state reports}} | {{PASSED/FAILED/BLOCKED/N/A; state not run explicitly}} |
+| Project-selected tests | {{expected set and environment}} | {{shard/final-state reports}} | {{PASSED/FAILED/BLOCKED/N/A; state not run explicitly}} |
 | Human acceptance/change retest | {{accepted scope and affected items}} | {{explicit decision and old/new candidate relationship}} | {{accepted / pending operation / change requested and retest}} |
 | Other necessary categories | {{choose by risk, delete irrelevant rows}} | {{evidence or gap}} | {{applicability}} |
 

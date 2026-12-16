@@ -72,11 +72,11 @@ Agent sections are combined or split by tier; existing plans keep their old file
 ## 4. User workbench and plan status
 
 `user.md` stays in the root and maps the project task register to Q waiting on you, N in progress, P scheduled and E ended this cycle.
-Use `context-handoff` [Workbench rules](../../context-handoff/references/workbench.md) for format, stage commitments, requirement labels and whole-page refresh.
+Use `user-workbench` [Workbench rules](../../user-workbench/references/workbench.md) for format, stage commitments, requirement labels and whole-page refresh.
 Subtasks appear in Q only when the user must decide or act; internal evidence stays in status or archive.
 After an answer, save the formal decision and read it back before removing Q; verify reported operations before removing them.
 
-`plans/<plan-id>/status.md` is the execution fact file: stable task and subtask identities, exact writers, candidate identity, in-flight items, accumulated evidence, hand-back and next step. `governance/collaboration.md` is the management method; `user.md` is the user's current view; `retention.yaml` configures when a plan may close. Keep these four roles distinct; existing checkpoint and workbench templates from `context-handoff` are reused rather than duplicated here.
+`plans/<plan-id>/status.md` is the execution fact file: stable task and subtask identities, exact writers, candidate identity, in-flight items, accumulated evidence, hand-back and next step. `governance/collaboration.md` is the management method; `user.md` is the user's current view; `retention.yaml` configures when a plan may close. Keep these four roles distinct; existing checkpoint and workbench templates from `context-handoff` and `user-workbench` respectively are reused rather than duplicated here.
 
 ## 5. Project extensions
 

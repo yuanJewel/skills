@@ -22,7 +22,7 @@ Not every project must fill every category; first state why a category is requir
 | --- | --- | --- |
 | Requirements and review | Acceptance set, review scope, known defects and their disposition | The author says "fixed" but the review issue was never re-verified |
 | Build and candidate | Artefact provenance, dependencies/generated artefacts and the runtime are consistent | The workspace has the fix, the tests still run the old image |
-| Local full suite | Expected set, complete set of shards, environment, valid final state, failures/reruns | Reading only the overall exit code; missing shards or skips counted as passed |
+| Full suite if required | Expected set, complete set of shards, environment, valid final state, failures/reruns | Reading only the overall exit code; missing shards or skips counted as passed |
 | Data/configuration/permissions | Applicable compatibility, migration prerequisites, structure validation and rejection paths | Only normal requests verified; configuration notes taken as proof of a correct real deployment |
 | Health and critical paths | Separate targets for liveness, readiness and business assertions; failures observable | health 200 standing in for business success/complete state |
 | Recovery capability | Availability of the previous version/artefact, rollback prerequisites, data compatibility and a synthetic drill | Treating switching the binary back as making all data reversible |

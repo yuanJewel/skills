@@ -17,7 +17,7 @@ Latest checkpoint: {{this identifier, save time, complete or concrete gaps}}
 | --- | --- | --- | --- | --- | --- | --- |
 | {{task ID/name}} | {{task_register_state}} | {{stage_limit_confirmation_and_absolute_deadline}} | {{responsibility, current writer, exact files/scope}} | {{result; candidate content identity; check evidence and coverage}} | {{unfinished and unverified written separately}} | {{one directly executable step; which prerequisite it waits on}} |
 
-State maps the project task register's backlog / scheduled / started / ended (including cancelled) under [Workbench rules](../references/workbench.md).
+State maps the project task register's backlog / scheduled / started / ended (including cancelled) under [Workbench rules](../../user-workbench/references/workbench.md).
 Stage commitment records the proposed/confirmed limit, confirming executor and absolute completion time; user waits are untimed.
 Old records lacking either field mean unknown: locate the task register and confirmation, never infer ended or permission to start.
 

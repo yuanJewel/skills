@@ -10,7 +10,7 @@ Read only the relevant section for an unfamiliar contract, role ambiguity or per
 | Responsibilities and non-responsibilities | Whether the request falls under this role; avoid gaining project-wide operation rights by being called "owner". |
 | Inputs, processing steps and deliverables | Which material to read now, what work to do and where results actually go; the body should guide action, not merely describe a title. |
 | Writable scope and items that cannot be self-signed | Checked together with this approval, ownership and the sole writer; a contract's allowed scope is not the current file write seat and does not replace independent review or human decision. |
-| End conditions | Which result ends this responsibility; consume `context-handoff` for preservation and transfer conditions. |
+| End conditions | Which result ends this responsibility; consume `context-handoff` for preservation and `session-takeover` for transfer conditions. |
 
 The current task separately supplies goal, mode, plan/phase/stable task identity, acceptance and approval source; do not copy them into the long-term role definition. A short consultation needs only enough goal and boundary to answer. Current state separately supplies session handle, results, open items, in-flight work and resource occupancy; role ID, task ID and host session handle cannot substitute for one another.
 
@@ -37,7 +37,7 @@ When only the role table claims write access while status shows another writer, 
 A request to continue an old task may also assign a role.
 Match that responsibility using sections 1–2, without treating the old role title as current authorisation.
 Object location, history recovery, execution checks, stopping and write transfer are maintained solely in
-[context-handoff's takeover procedure](../../context-handoff/references/takeover.md).
+[session-takeover's takeover procedure](../../session-takeover/references/takeover.md).
 The `takeover` anchor above remains a routing entry; it contains no second recovery method.
 When recovery cannot be verified, role adoption may complete while conflicting execution remains paused under that procedure.
 
@@ -49,5 +49,5 @@ On a repeated call in the same session, reuse an unchanged role body and current
 When the task, responsibility or effective contract changes, read the relevant delta and re-evaluate the assigned scope.
 A missing host handle is unknown; verify the association before adding another record.
 Recovery, a revived old session and concurrent write-seat changes follow
-[context-handoff's takeover procedure](../../context-handoff/references/takeover.md).
+[session-takeover's takeover procedure](../../session-takeover/references/takeover.md).
 Do not restore write permission from a stale role record or impersonate the earlier executor.

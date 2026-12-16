@@ -12,9 +12,6 @@ Used to organise state before phase delivery and context recovery. A checkpoint 
 | User requests handover or pause, or available context is clearly insufficient | Goal, constraints that must not be lost, in-flight work and continuation entry | Stop/hand over per the actual request; saving is not stopping. |
 | Execution-channel failure, request rejection or after recovery | Last proven result, whether the action was accepted/executed, unknowns | Recover via the takeover topic; do not assume the last operation before failure did not happen. |
 
-Do not force closure by calendar, fixed round count or fixed hours. If a phase clearly deviates from expected duration, update reason, remaining work and range; ask the user to decide only when existing scope/budget is exceeded or a real choice exists, and do not reset accumulated totals with a new session. Logging every tool call has no value; record the changes sufficient to avoid loss, redo or double writes.
-Negotiated stage limits in workbench N are budgets: a likely miss is reported in Q before the deadline; see [Workbench rules](workbench.md).
-
 ## 2. How one refresh is done
 
 1. Read the current status's revision identifier, sole writer and latest takeover record; confirm you still hold write permission for this file. Several sessions seeing the same role name does not make them all writers.
@@ -23,7 +20,6 @@ Negotiated stage limits in workbench N are budgets: a likely miss is reported in
 4. For every parent/child session, tool or command that may be executing, record last observation, write scope, state and occupancy. Mark unknown without a complete observation; business "awaiting answer/blocked/submitted" does not replace an execution final state.
 5. Write one directly executable next step and its prerequisites; list conflicting scope separately, and separately list authorised non-conflicting work. A successor should be able to tell "read evidence" from "re-run operation".
 6. Update current facts and checkpoint identifier in the existing status, then re-read to verify content, links and writer. If an external modification is found while writing, do not overwrite it; keep your own candidate at an approved location and resolve the write-seat conflict. Without an approved fallback location, state in the reply that the save is incomplete.
-7. Before refreshing the user workbench, confirm the current decision is saved at its authoritative destination and readable. Remove handled items only after confirmed success; on save failure keep the unsaved state and say so — never delete the only record first. Rebuild the entire page and run the [workbench self-check](workbench.md) before publishing.
 
 The plan envelope only locates the body; the status template is a contract of meaning, not a mandatory column set. When the project already has equivalent sections, map onto them; do not create `handoff.md`, a status JSON or a second plan. Split into topics per project convention only when a single status can no longer clearly verify task, child executions and evidence; the status stays the single entry, and the whole directory tree is not kept permanently loaded.
 
@@ -35,24 +31,7 @@ Read originals according to the assertions the next step depends on: for approva
 
 Handle three kinds of reading problem separately: information never saved — go back to the source for minimal evidence; saved but missed — locate the necessary section; too much read — keep originals, narrow retrieval and return scope. For scattered material add entry pointers rather than rebuilding a full copy. Read key tool/API parameters from the current tool contract; a handover summary does not rewrite or guess the call schema.
 
-## 4. Request or context failures
-
-"Request too large", 413 or similar wording alone cannot tell which layer failed, still less that the old task stopped. Preserve existing results and the last action handle first, then distinguish: local client rejection, execution channel/gateway body limit, model context/output limit, tool output or attachment limit; if indistinguishable, write "to be located".
-
-Record minimal evidence only when diagnosis needs it and access is permitted: error text and time, request/response correlation ID, whether it occurred before sending or after acceptance, relevant byte/token/attachment metrics with units. Avoid reading credentials, full private requests or configuration to assemble evidence. Query action state through the old handle; while state is unknown, never blindly retry calls that may have side effects.
-
-Any threshold statement carries at least the applicability conditions below, stored in the project capability record or existing evidence, never as a constant of this package:
-
-| Item | Required evidence |
-| --- | --- |
-| Limited object | Request body bytes, single attachment, input/output tokens or another object; units are not interchangeable. |
-| Execution environment | Host/client and relevant versions, execution channel, model; when only request configuration is visible, distinguish requested from effective. |
-| Source and date | Official limit or actual observation, verification date, concrete evidence entry and test conditions. |
-| Conclusion scope | "This sample passed", "this size failed" or a proven boundary; one success does not prove no upper limit. |
-
-Prefer trimming unnecessary output, reading by section and referencing stored originals. If compaction or a session switch is really needed, complete the checkpoint first and operate per available host capability and the user's existing authorisation; without the capability, give the shortest manual continuation action, never pretending compaction or session creation already happened. Do not change accounts, switch execution channels, tune gateways or auto-install hooks to get around a failure. For failures that cannot be located, report what was ruled out and the next minimal check; do not resend the same thing repeatedly.
-
-## 5. Continuation self-check and counterexamples
+## 4. Continuation self-check and counterexamples
 
 Try to answer from the checkpoint: where are the goal and approval; which copy is the current result; which conclusion applies only to old content; who else may write; which occupancy could not be released; what are the next step and its failure recovery. If an answer depends on the author's memory alone, add that one evidence entry. This check is not independent review and does not prove unsampled content correct.
 

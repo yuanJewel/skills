@@ -43,12 +43,9 @@ Each plan names an acceptance owner in `status.md`. Final acceptance is given by
 ## 4.1 Task states and stage commitments
 
 The project task register holds the authoritative state: backlog (later, outside this cycle), scheduled (this cycle, not started), started (any stage begun, including user waits and close-out after acceptance), ended (accepted and close-out complete, or cancelled).
-`user.md` maps these states under `context-handoff` [Workbench rules](../../context-handoff/references/workbench.md); regression reasons belong in the register.
-The plan proposes stage limits; before starting, the executor confirms or revises the limit with reasons in status.
-A revision delaying planned total completion goes to Q first. User-wait stages are untimed.
-Before a likely miss, report Q with reasons, a new estimate and handling options; reported work may continue, with the original commitment preserved and overrun recorded for later user resolution.
-Unreported overdue work is a violation: immediately add Q and mark it as not reported in advance.
-Detailed negotiation, deadline display and calibration rules have one authority: `context-handoff` Workbench rules.
+`user.md` maps these states under `user-workbench` [Workbench rules](../../user-workbench/references/workbench.md); regression reasons belong in the register.
+Projects that track stage limits define how to agree or revise them. Display current commitments through `user-workbench`.
+
 
 ## 5. Handing the next step to another agent: entry and locating sentence
 
@@ -73,7 +70,7 @@ Existing safeguards:
 - The locating sentence is a natural-language message for the receiving tool, role and project convention; it supports both directions of assignment (A designs/B implements or the reverse). Give a CLI command only when the actual client and syntax are verified and the user wants one; never guess a tool's command line or require a new session when the existing one can continue.
 - Reference existing context by real locators; do not paste the whole history, and write actual values in the entry, not `{{field}}` markers where the value is already known.
 - The entry cannot grant more than the current authorisation. When a writer's final state or a preceding acceptance is unknown, the instruction states the pause condition instead of assuming it is met.
-- Drafting the entry is not sending it or dispatching the work; the delivery says that the user forwards it. The brief/receipt semantics come from `subtask-dispatch` and the continuation contract from `context-handoff`; this section fixes only what the handover entry must contain.
+- Drafting the entry is not sending it or dispatching the work; the delivery says that the user forwards it. The brief/receipt semantics come from `subtask-dispatch` and the continuation contract from `session-takeover`; this section fixes only what the handover entry must contain.
 - When no other agent is needed, deliver normally; do not invent a hand-over, a subtask or a new task to satisfy this rule.
 
 Entry lifecycle and delivery:
@@ -81,7 +78,7 @@ Entry lifecycle and delivery:
 1. **Identity**: use `<plan-id>-H<n>`, increasing within the plan, never reusing an ID; one receiver and step per entry. No next step for another agent -> no entry.
 2. **Immutable content**: after issue, change no body fields. Amend with a new entry and mark the old one `Void (replaced by <new-id>)`.
    A received entry cannot be voided until handed back or an authorised stop/write-transfer process has completed.
-3. **Reception first**: pending -> verify preconditions, mark `Received (<time>)`, confirm the stage limit, then start.
+3. **Reception first**: pending -> verify preconditions, mark `Received (<time>)`, check any applicable timing agreement, then start.
    Void -> follow its replacement. Received or handed back -> do not execute again; stop and report to the user.
    Unmet preconditions (candidate drift, unknown writer) -> do not start; record the cause below the entry and hand back.
 4. **Entry control fields and receipt**: the receiver's write scope always includes this entry's State field and its receipt section, even when their result is a report only.

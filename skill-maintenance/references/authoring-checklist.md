@@ -25,8 +25,8 @@ Detailed author rules live in [Design and authoring method](design-and-authoring
 | Each adjacent exclusion owned by another package names that package, e.g. "handled by `docker-local-environment`". | manual: map exclusions to their owner packages. | [Convention 6](design-and-authoring.md#library-wide-author-conventions) |
 | `metadata.version` is semantic and bumped for every published change. | manual: compare the version with the previous published package. | [Handover](#6-before-handover) |
 | Body gives required inputs, key branches, missing-X -> do-Y, completion conditions and when to read linked supporting pages. | manual: walk a concrete request; resolve every "see the docs" reference. | [Authoring method](design-and-authoring.md) |
-| Resource paragraph uses cost/reasoning grade words and the project resource mapping. | manual: inspect the recommendations and host-limit inputs. | [Convention 7](design-and-authoring.md#library-wide-author-conventions) |
-| `## Sources` contains exactly three numbered items. | manual: count items and check their required content. | [Convention 1](design-and-authoring.md#library-wide-author-conventions) |
+| Any resource advice follows the project configuration. | manual: inspect the recommendations and host-limit inputs. | [Convention 7](design-and-authoring.md#library-wide-author-conventions) |
+| `## Sources` links to the matching public package record. | manual: verify the heading and required attribution. | [Convention 1](design-and-authoring.md#library-wide-author-conventions) |
 
 ## 3. Author conventions 1–11
 
@@ -34,7 +34,7 @@ These are check summaries; the [full conventions](design-and-authoring.md#librar
 
 | # | Check | How | Detail |
 | --- | --- | --- | --- |
-| 1 | Sources has three items covering pinned source, adaptation and license. | manual: count and inspect the items. | [Convention 1](design-and-authoring.md#library-wide-author-conventions) |
+| 1 | The public record covers pinned source, adaptation and license. | manual: compare source IDs, immutable links and shipped files. | [Convention 1](design-and-authoring.md#library-wide-author-conventions) |
 | 2 | License naming, byte identity and Apache notices follow the source. | manual: inspect filenames and notices; compare hashes. | [Convention 2](design-and-authoring.md#library-wide-author-conventions) |
 | 3 | No explicit unfinished author scaffolding markers remain in the checked text. | lint | [Marker coverage and exemptions](compatibility-and-upgrades.md#lint-inputs-and-outputs) |
 | 3 | Fields use `{{field}}`; tool-native syntax stays unchanged; no unfinished TODO/TBD remains, including templates. | manual: inspect fields, examples and template prose. | [Convention 3](design-and-authoring.md#library-wide-author-conventions) |
@@ -81,7 +81,8 @@ Change the definition only in its owner; the links below locate the existing con
 | Local resource cleanup | `task-implementation` | [Cleanup](../../task-implementation/references/cleanup.md) |
 | Overall proposal, requirement format and acceptance boundaries | `plan-outline` | [Proposal entry](../../plan-outline/SKILL.md) |
 | Detailed-design template, implementation boundaries, recovery, estimates and review | `plan-design` | [Template](../../plan-design/assets/plan.md); [boundaries](../../plan-design/references/task-boundaries.md#boundaries), [recovery](../../plan-design/references/task-boundaries.md#recovery), [estimates](../../plan-design/references/task-boundaries.md#estimates), [review](../../plan-design/references/task-boundaries.md#review) |
-| Session takeover and write handover | `context-handoff` | [Takeover](../../context-handoff/references/takeover.md) |
+| Session takeover and write handover | `session-takeover` | [Takeover](../../session-takeover/references/takeover.md) |
+| User-facing progress and decisions | `user-workbench` | [Workbench](../../user-workbench/references/workbench.md) |
 | Verification status meanings | `verification-gate` | [Statuses and wording](../../verification-gate/SKILL.md#statuses-and-wording) |
 | Candidate content identity and manifest script | `change-review` | [Candidate manifest](../../change-review/scripts/candidate-manifest.py) |
 | History retention and archive verification | `archive-maintenance` | [Retention and references](../../archive-maintenance/references/retention-and-references.md) |

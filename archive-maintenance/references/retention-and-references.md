@@ -12,7 +12,7 @@
 
 When age, capacity or count crosses a threshold, first count and classify; without configuration give an auditable proposal and never set a default period yourself. Contracts such as legal hold, complete audit sets, or no-modify/no-delete apply only to their own objects. A business audit requirement of "complete and queryable online + archive" does not mean all AI drafts are kept forever, and grants this package no business migration permission. Old directories the current task explicitly keeps are not put on the move-out list.
 
-Each fact has a single current authoritative destination; historical originals may be preserved in multiple copies, but the index marks version and state. Errors in a confirmed item are linked to a new erratum item, never patched in place. The current workbench/checkpoint uses the existing `context-handoff` contract: move handled items out only after a successful save and follow its workbench format without adding display rules here. This package provides archive evidence only.
+Each fact has a single current authoritative destination; historical originals may be preserved in multiple copies, but the index marks version and state. Errors in a confirmed item are linked to a new erratum item, never patched in place. The current workbench uses the existing `user-workbench` contract: move handled items out only after a successful save and follow its workbench format without adding display rules here. This package provides archive evidence only.
 
 <a id="task-materials"></a>
 
@@ -23,7 +23,7 @@ Before branch/worktree closure, classify approvals, review evidence, uncommitted
 
 - Record the stable task, source branch/commit and actual integration or archive ref as provenance.
   A Git tag preserves committed history only; it cannot prove that residual files, attachments or original approvals were saved.
-- Active or unknown writers -> leave their material and worktree in place and use `context-handoff` to verify continuation conditions.
+- Active or unknown writers -> leave their material and worktree in place and use `session-takeover` to verify continuation conditions.
   Do not freeze a copy as confirmed while another writer may still change the source.
 - Dirty worktree after integration -> keep the integrated candidate and residual changes distinct.
   Preserve residual material under the authorised file list and retention contract before referring closure back to `branch-lifecycle`.

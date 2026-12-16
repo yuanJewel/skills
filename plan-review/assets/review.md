@@ -6,7 +6,7 @@ Decisions needed: {{question_default_and_consequences_or_none}}
 Track open items in requirements section 1 or the status file's unfinished column.
 
 - Object: {{plan location, version/content identifier; identifiers before and after review and whether they match}}
-- Type: {{author self-check / independent review; reviewer and whether they took part in writing}}
+- Type: {{independent reviewer and relationship to the proposal}}
 - Scope: {{goal, original requirements/approval source, evidence read; state the uncovered parts explicitly}}
 
 ## Requirements and scope check
@@ -27,9 +27,9 @@ Write each as an independent, actionable issue; order by impact, not by review t
 - Suggestion: {{minimal fix and trade-offs; who must decide or rewrite}}
 - Re-verification: {{how to prove the issue is gone, which adjacent items need re-verifying}}
 
-## Four-dimension coverage and remaining unknowns
+## Feasibility and remaining unknowns
 
-Briefly note what was verified for architecture, quality, testing and performance; give a reason for any not applicable.
+Record constraints checked, conflicting decisions and acceptance gaps.
 Keep existing implementation and proposed additions separate; commands not run, unknown scale or missing protocols cannot be filled in as pass.
 
 ## Rework and handover

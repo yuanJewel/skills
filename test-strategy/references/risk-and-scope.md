@@ -44,6 +44,6 @@ After the candidate changes, verify the affected files/dependencies, generated a
 Existing evidence that can be shown to be unrelated continues to be cited; when impact cannot be bounded, widen to the possibly affected parts and state why.
 For a change to acceptance expectations, verify the approval basis first; do not change the standard on your own after a test goes red.
 
-The complete release full suite is carried by the pinned candidate of the go-live preparation phase;
+If the project requires a full release suite, bind it to the pinned candidate.
 the "all cases relevant this time" chosen day to day is called relevant regression and is not conflated with the release full suite.
 An interrupted existing full suite is also recovered by execution batch and impact; cases never reached do not count as passed.

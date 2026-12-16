@@ -41,6 +41,6 @@ A confirmed record is frozen; additions and corrections go into a new record wit
 
 {{Which steps are complete, which objects remain in place, why, and the next action; on copy interruption/same-name target/source change, list the last confirmed state per item.}}
 
-{{Retrievable entry to the original approval/sole evidence; summaries only navigate. The user's current items are updated by the original workbench owner per context-handoff; do not copy a version here.}}
+{{Retrievable entry to the original approval/sole evidence; summaries only navigate. The user's current items are updated by the original workbench owner per user-workbench; do not copy a version here.}}
 
 {{This batch's temporary/subtask leftover list, main-task takeover responsibility, executable recovery entry; in-flight and writes-stopped facts, unverified scope.}}

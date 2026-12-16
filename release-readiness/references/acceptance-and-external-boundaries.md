@@ -2,7 +2,7 @@
 
 ## Human acceptance package
 
-After one local full suite meets the criteria, give the user a directly operable entry/path, the candidate, the key behaviours to look at with expectations, and the limitations not proven locally.
+When the project calls for human acceptance, give the user a directly operable entry/path, the candidate, the key behaviours to look at with expectations, and the limitations not proven locally.
 The human need not carry hashes or read internal logs; internal records can bind the candidate they saw by artefact identity. For a very small scope give short steps; no large table is mandatory.
 
 Classify each piece of feedback: accepted, change requested, needs clarification, not yet operated.
@@ -38,7 +38,7 @@ The go-live window states its prerequisites; the end of automated tests is not t
 Give one main recommendation by evidence and list limitations:
 
 - **Needs fixes or more evidence**: point out the required failed/blocked items, the impact and the minimal recovery; do not erase other valid passes.
-- **Ready for human acceptance**: the pinned candidate, local full suite and necessary reviews are satisfied, and human acceptance is not yet complete; do not say it is ready to release.
+- **Ready for human acceptance**: the pinned candidate, applicable tests and reviews are satisfied, and human acceptance is not yet complete; do not say it is ready to release.
 - **Awaiting final human decision**: applicable review/re-verification and human acceptance are complete, and the remaining external manual items and risks are stated;
   whether a conditional go-live is allowed is decided by whoever holds that authority.
 

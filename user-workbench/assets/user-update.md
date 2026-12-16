@@ -1,4 +1,5 @@
 <!-- Rebuild the entire page from current facts.
+Omit the version suffix and timing columns where the project does not use them. Adapt E to the project's reporting period.
 Delete this comment when generating the page.
 Rules and pre-publish self-check: ../references/workbench.md. -->
 

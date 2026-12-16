@@ -54,7 +54,8 @@ Execution documents reference those IDs; the status file references checks by ID
 | Task document set and standing document format | `documentation-authoring` |
 | Overall proposal method and requirements format | `plan-outline` |
 | Detailed-design method and template | `plan-design` |
-| Status file, plan envelope and workbench | `context-handoff` |
+| Status file and plan envelope | `context-handoff` |
+| User workbench | `user-workbench` |
 | Agent handover and location rules | `ai-workspace-governance` |
 | Subtask brief and receipt | `subtask-dispatch` |
 | Implementation receipt fields | `task-implementation` |

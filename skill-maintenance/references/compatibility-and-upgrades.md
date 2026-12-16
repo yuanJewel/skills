@@ -10,6 +10,8 @@ When the host offers no model/reasoning-tier setting or the field is unsupported
 
 ## Lint inputs and outputs
 
+Lint follows the short source link within the allowed library root. Check its heading manually. Compare the public record with pinned sources, license hashes and any required attribution and modification notices. Lint cannot establish legal completeness.
+
 The formal program is read-only. Python restricted YAML supports two-space mappings and single-line plain/single-quoted/JSON double-quoted scalars; sequences, block scalars, anchors, tags and other YAML features exit `2`, meaning insufficient capability or not reliably decidable; this cannot be used to call valid YAML illegal. Duplicate keys, missing required fields, name/real-directory mismatch and field length beyond the specification are `1`. The single-field 1024-Unicode-character check on description and the host discovery listing budget are two separate things; there is no 120-character hard gate.
 
 Type checks cover only name/description and fields this program consumes from explicit configuration; full types/semantics of optional standard fields such as metadata and license, and of host extensions, are not validated and must be verified separately against the target standard and host. An explicit null cannot then take a child mapping; reserved indicators, non-YAML-printable characters and other unparseable input return 2. Explicit JSON rejects NaN/Infinity and numbers that overflow to non-finite values, rather than swallowing them as legal unknown fields.
