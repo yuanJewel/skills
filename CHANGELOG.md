@@ -4,6 +4,27 @@ All notable changes to this library are recorded here. The format follows [Keep 
 
 ## [Unreleased]
 
+### Added
+- `session-takeover` 0.1.0 — Resume interrupted work by checking prior operations, outstanding writes and ownership before retrying. Read earlier conversations only with explicit permission. ([d3dda8e](https://github.com/yuanJewel/skills/commit/d3dda8e1a5f9380046f3c0c23986f1c41f1a38d0))
+- `user-workbench` 0.1.0 — Refresh a progress board from project records, even when those records are read-only. Keep answered questions open until the decision is verified at its source. ([d3dda8e](https://github.com/yuanJewel/skills/commit/d3dda8e1a5f9380046f3c0c23986f1c41f1a38d0))
+- `design-review` 0.1.0 — Review a detailed design against the approved proposal. Trace interface changes, partial failures, recovery and testable acceptance criteria. ([d3dda8e](https://github.com/yuanJewel/skills/commit/d3dda8e1a5f9380046f3c0c23986f1c41f1a38d0))
+
+### Changed
+- `context-handoff` 0.1.4, `role-bootstrap` 0.1.2, `project-context` 0.1.2, `context-budget` 0.1.1 — Keep checkpoint creation in `context-handoff`. For individual installs, add `session-takeover` for resuming work and `user-workbench` for progress updates. Point links to `references/takeover.md` at `session-takeover`, and links to `references/workbench.md` and `assets/user-update.md` at `user-workbench`. ([d3dda8e](https://github.com/yuanJewel/skills/commit/d3dda8e1a5f9380046f3c0c23986f1c41f1a38d0))
+- `plan-outline` 0.1.1, `plan-design` 0.1.2, `plan-review` 0.1.3, `change-review` 0.1.4 — Use `plan-review` for scope, feasibility and acceptance, `design-review` for implementation details and `change-review` for code. ([d3dda8e](https://github.com/yuanJewel/skills/commit/d3dda8e1a5f9380046f3c0c23986f1c41f1a38d0))
+- `subtask-dispatch` 0.1.2, `task-implementation` 0.1.2, `branch-lifecycle` 0.1.2, `estimation` 0.1.1 — Clarify who can write to each worktree, how to check unfinished work before cleanup and how to account for waiting time. ([d3dda8e](https://github.com/yuanJewel/skills/commit/d3dda8e1a5f9380046f3c0c23986f1c41f1a38d0))
+- `systematic-diagnosis` 0.1.4, `guided-evidence-collection` 0.1.3 — Clarify when to investigate locally and when to ask an authorised operator for redacted evidence from an inaccessible environment. ([d3dda8e](https://github.com/yuanJewel/skills/commit/d3dda8e1a5f9380046f3c0c23986f1c41f1a38d0))
+- `test-strategy` 0.1.3, `verification-gate` 0.1.3, `release-readiness` 0.1.3 — Distinguish test selection, evidence for completion claims and the checks needed to release a specific revision. ([d3dda8e](https://github.com/yuanJewel/skills/commit/d3dda8e1a5f9380046f3c0c23986f1c41f1a38d0))
+- `code-security-review` 0.1.4, `ai-trace-audit` 0.1.3, `coding-conventions` 0.1.3 — Narrow the review guidance to trust boundaries, unsupported claims and project conventions respectively. ([d3dda8e](https://github.com/yuanJewel/skills/commit/d3dda8e1a5f9380046f3c0c23986f1c41f1a38d0))
+- `ai-workspace-governance` 0.1.3, `archive-maintenance` 0.1.3, `documentation-authoring` 0.1.4, `skill-maintenance` 0.1.3 — Update references to the split packages and clarify how to maintain document links, archive records and package attribution. ([d3dda8e](https://github.com/yuanJewel/skills/commit/d3dda8e1a5f9380046f3c0c23986f1c41f1a38d0))
+- `go-patterns` 0.1.2, `go-testing` 0.1.2, `grpc-proto-contract` 0.1.2, `http-api-design` 0.1.2, `mysql-migration-safety` 0.1.2, `redis-patterns` 0.1.2 — Shorten the backend guides and clarify when to check concurrency, API compatibility, migration recovery and duplicate side effects. ([d3dda8e](https://github.com/yuanJewel/skills/commit/d3dda8e1a5f9380046f3c0c23986f1c41f1a38d0))
+- `vue3-development` 0.1.2, `vue-testing` 0.1.2, `playwright-e2e` 0.1.2, `pytest-patterns` 0.1.2 — Clarify which behaviours to verify in component and browser tests and how to isolate pytest fixtures. ([d3dda8e](https://github.com/yuanJewel/skills/commit/d3dda8e1a5f9380046f3c0c23986f1c41f1a38d0))
+- `docker-local-environment` 0.1.2, `external-dependency-simulation` 0.1.2, `gitlab-webhook-local-git` 0.1.2, `ldap-rbac` 0.1.2, `cloud-api-integration` 0.1.2 — Focus integration guidance on isolated dependencies, simulated failures, repeated events, access revocation and API retries. ([d3dda8e](https://github.com/yuanJewel/skills/commit/d3dda8e1a5f9380046f3c0c23986f1c41f1a38d0))
+- `jenkins-pipeline-jjb` 0.1.2, `deployment-patterns` 0.1.2, `container-image-management` 0.1.3 — Separate job troubleshooting, rollout and rollback decisions, and image distribution checks. ([d3dda8e](https://github.com/yuanJewel/skills/commit/d3dda8e1a5f9380046f3c0c23986f1c41f1a38d0))
+
+### Docs
+- Refresh both README indexes and centralise package source and adaptation notes in `THIRD_PARTY_NOTICES.md`. Licences and applicable notices stay with each package. ([d3dda8e](https://github.com/yuanJewel/skills/commit/d3dda8e1a5f9380046f3c0c23986f1c41f1a38d0))
+
 ## [0.1.2] - 2026-11-12
 
 ### Added
